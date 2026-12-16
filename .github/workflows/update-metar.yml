@@ -1,0 +1,35 @@
+name: Update METAR data
+
+on:
+  schedule:
+    - cron: "12 * * * *"   # 매시 12분 (METAR 정시/30분 발표 이후). GitHub 스케줄은 수 분 지연될 수 있음
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-metar
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch latest METAR/SPECI and merge into existing JSON
+        run: |
+          python3 claude-src/scripts/fetch_metar.py RKPS RKSI RKPC RKSS \
+            --out claude-src/public/data --out claude/data
+      - name: Commit and push if changed
+        run: |
+          git config user.name "metar-bot"
+          git config user.email "metar-bot@users.noreply.github.com"
+          git add claude-src/public/data claude/data
+          if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
+          git commit -m "data: METAR update $(date -u +'%Y-%m-%d %H:%MZ')"
+          git pull --rebase origin main
+          git push

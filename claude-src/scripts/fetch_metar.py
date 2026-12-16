@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """항공기상청(global.amo.go.kr) METAR/SPECI 수집기 (표준 라이브러리만 사용).
 
-사용법:  python3 scripts/fetch_metar.py [ICAO ...]      (기본: RKPS)
+사용법:  python3 scripts/fetch_metar.py [ICAO ...] [--since YYYY-MM-DD] [--out DIR]
 출력:    public/data/metar_<icao>.json  (오래된 → 최신 오름차순)
 """
-import html, json, re, sys, urllib.request
+import argparse, html, json, re, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
@@ -36,9 +36,20 @@ class TableParser(HTMLParser):
         if self._cell is not None: self._cell.append(data)
 
 
-def download(icao):
-    req = urllib.request.Request(URL.format(icao), headers={"User-Agent": "Mozilla/5.0"})
-    raw = urllib.request.urlopen(req, timeout=30).read()
+def download(icao, tm=None):
+    """tm=None → 최신 24시간(GET). tm(KST) 지정 → 그 시각 직전 24시간(POST)."""
+    for attempt in range(3):
+        try:
+            if tm is None:
+                req = urllib.request.Request(URL.format(icao), headers={"User-Agent": "Mozilla/5.0"})
+            else:
+                body = urllib.parse.urlencode({"stnCd": icao, "tm": tm.strftime("%Y.%m.%d %H:%M")}).encode()
+                req = urllib.request.Request(URL.split("?")[0], data=body, headers={"User-Agent": "Mozilla/5.0"})
+            raw = urllib.request.urlopen(req, timeout=30).read()
+            break
+        except Exception:
+            if attempt == 2: raise
+            time.sleep(2 * (attempt + 1))
     for enc in ("utf-8", "euc-kr", "cp949"):
         try: return raw.decode(enc)
         except UnicodeDecodeError: pass
@@ -84,18 +95,19 @@ def resolve_times(rows, now):
     return rows
 
 
-def fetch(icao):
-    p = TableParser(); p.feed(download(icao))
+def fetch(icao, tm=None):
+    """한 번의 조회(24h) → 기록 리스트. qnh 는 원본(결측=None)."""
+    p = TableParser(); p.feed(download(icao, tm))
     raw = [c for c in p.rows if len(c) >= 18 and re.fullmatch(r"\d{6}Z", c[4])]
-    if not raw: raise SystemExit(f"{icao}: 파싱 가능한 행이 없습니다 (페이지 구조 변경?)")
+    if not raw: return None, []
     seen, rows = set(), []
     for c in raw:                                  # 1) (관측시각, 종류) 중복 제거
         key = (c[4], c[3].strip().upper())
         if key in seen: continue
         seen.add(key); rows.append({"_c": c, "_obs": c[4]})
-    resolve_times(rows, datetime.now(timezone.utc))
-    rows.sort(key=lambda r: (r["_t"], r["_c"][3] == "SPECI"))   # 3) 오름차순
-    recs, last_p = [], None
+    anchor = datetime.now(timezone.utc) if tm is None else (tm - timedelta(hours=9)).replace(tzinfo=timezone.utc)
+    resolve_times(rows, anchor)
+    recs = []
     for r in rows:
         c = r["_c"]
         d, vrb, spd, gust = parse_wind(c[5], c[6])
@@ -103,10 +115,6 @@ def fetch(icao):
         for cell in c[10:14]:
             amt, h = split_pair(cell)
             layers.append({"amt": num(amt, int), "base": num(h, int)} if num(amt, int) is not None or num(h, int) is not None else None)
-        p_hpa = num(c[15])
-        filled = p_hpa is None and last_p is not None
-        if p_hpa is None: p_hpa = last_p                 # 2) 기압 ffill
-        else: last_p = p_hpa
         recs.append({
             "t": r["_t"].strftime("%Y-%m-%dT%H:%MZ"),
             "kst": (r["_t"] + timedelta(hours=9)).strftime("%Y-%m-%dT%H:%M"),
@@ -116,21 +124,64 @@ def fetch(icao):
             "wx": c[8].split(),
             "cover": num(c[9], int),
             "layers": layers,
-            "temp": num(c[14]), "qnh": p_hpa, "qnhFilled": filled,
+            "temp": num(c[14]), "qnh": num(c[15]), "qnhFilled": False,
             "precip": num(c[16]), "snow": num(c[17]),
         })
-    return {"icao": icao, "name": raw[0][0], "source": URL.format(icao),
-            "fetchedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "records": recs}
+    return raw[0][0], recs
+
+
+def merge(old, new):
+    """(t,type) 기준 병합(새 값 우선) → 오름차순 → SPECI 기압 ffill."""
+    by = {}
+    for r in old + new:
+        r = dict(r)
+        if r.get("qnhFilled"): r["qnh"] = None          # 이전 ffill 값은 원본으로 되돌린 뒤 다시 채움
+        by[(r["t"], r["type"])] = r
+    recs = sorted(by.values(), key=lambda r: (r["t"], r["type"] == "SPECI"))
+    last = None
+    for r in recs:
+        r["qnhFilled"] = False
+        if r["qnh"] is None and last is not None: r["qnh"], r["qnhFilled"] = last, True
+        elif r["qnh"] is not None: last = r["qnh"]
+    return recs
 
 
 def main():
-    OUT.mkdir(parents=True, exist_ok=True)
-    for icao in [a.upper() for a in sys.argv[1:]] or ["RKPS"]:
-        data = fetch(icao)
-        f = OUT / f"metar_{icao.lower()}.json"
-        f.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
-        n = data["records"]
-        print(f"{icao}: {len(n)}건 ({n[0]['t']} → {n[-1]['t']}), SPECI {sum(r['type']=='SPECI' for r in n)}건 → {f}")
+    ap = argparse.ArgumentParser(description="항공기상청 METAR/SPECI 수집 (기존 JSON 에 병합)")
+    ap.add_argument("icao", nargs="*", default=["RKPS"])
+    ap.add_argument("--since", help="이 날짜(KST, YYYY-MM-DD)부터 현재까지 24시간 단위로 거슬러 올라가며 백필")
+    ap.add_argument("--out", action="append", help="출력 디렉터리(여러 번 지정 가능). 기본: public/data")
+    a = ap.parse_args()
+    outs = [Path(o) for o in a.out] if a.out else [OUT]
+    now_kst = datetime.now(timezone.utc).replace(tzinfo=None) + timedelta(hours=9)
+    tms = [None]
+    if a.since:
+        t, lim = now_kst.replace(minute=0, second=0, microsecond=0), datetime.strptime(a.since, "%Y-%m-%d")
+        while t > lim:
+            t -= timedelta(hours=24); tms.append(t)
+    for icao in [x.upper() for x in a.icao]:
+        old, name = [], icao
+        for o in outs:
+            f = o / f"metar_{icao.lower()}.json"
+            if f.exists():
+                j = json.loads(f.read_text(encoding="utf-8")); old = j["records"] + old; name = j.get("name", name)
+        got = []
+        for tm in tms:
+            n, recs = fetch(icao, tm)
+            if n: name = n
+            got += recs
+            if len(tms) > 1: time.sleep(0.4)
+        recs = merge(old, got)
+        if not recs: raise SystemExit(f"{icao}: 수집된 기록이 없습니다 (페이지 구조 변경?)")
+        if old and recs == merge(old, []) and all((o / f"metar_{icao.lower()}.json").exists() for o in outs):
+            print(f"{icao}: 새 관측 없음 (총 {len(recs)}건, 최신 {recs[-1]['kst']} KST) — 파일 변경 없음"); continue
+        data = {"icao": icao, "name": name, "source": URL.format(icao),
+                "fetchedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "records": recs}
+        for o in outs:
+            o.mkdir(parents=True, exist_ok=True)
+            f = o / f"metar_{icao.lower()}.json"
+            f.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        print(f"{icao}: 신규 {len(got)}건 조회 → 총 {len(recs)}건 ({recs[0]['kst']} → {recs[-1]['kst']} KST), SPECI {sum(r['type']=='SPECI' for r in recs)}건")
 
 
 if __name__ == "__main__":

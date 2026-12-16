@@ -36,7 +36,7 @@ async function loadAirport(icao) {
 }
 function setData(icao, recs, src) {
   S.icao = icao; G.ap = airportInfo(icao); S.recs = recs; S.pins = detectPins(recs); S.src = src;
-  S.tMin = recs[0].ms; S.tMax = recs[recs.length - 1].ms; S.t = S.tMin; S.rev++; G.best = null;
+  S.tMin = recs[0].ms; S.tMax = recs[recs.length - 1].ms; S.t = S.tMax; S.rev++; G.best = null;
   rebuildTimeline(); buildNodes(); $('#src').textContent = `${icao} · ${recs.length} obs · ${src}`; $('#src').title = $('#src').textContent;
   $('#apt').value = icao; refreshAptOptions();
   MODES.cube?.apRev; // 공항 변경은 cube 가 icao 로 감지
@@ -128,7 +128,7 @@ track.addEventListener('pointerup', () => (scrub = false));
 window.addEventListener('resize', () => S.recs.length && rebuildTimeline());
 
 function syncPlay() { $('#btnPlay').textContent = S.playing ? '❚❚' : '▶'; }
-$('#btnPlay').addEventListener('click', () => { if (!S.playing && S.t >= S.tMax - 1) S.t = S.tMin; S.playing = !S.playing; syncPlay(); });
+$('#btnPlay').addEventListener('click', () => { if (!S.playing && S.t >= S.tMax - 1) S.t = Math.max(S.tMin, S.tMax - 24 * 3600e3); S.playing = !S.playing; syncPlay(); });
 $$('#speeds button').forEach((b) => b.addEventListener('click', () => { S.speed = +b.dataset.s; $$('#speeds button').forEach((x) => x.classList.toggle('on', x === b)); }));
 const jumpPin = (dir) => { const on = S.pins.filter((p) => p.onset).sort((a, b) => a.ms - b.ms); const p = dir > 0 ? on.find((x) => x.ms > S.t + 1000) : [...on].reverse().find((x) => x.ms < S.t - 1000); if (p) { S.t = p.ms; S.playing = false; syncPlay(); } };
 $('#btnNextPin').addEventListener('click', () => jumpPin(1)); $('#btnPrevPin').addEventListener('click', () => jumpPin(-1));
