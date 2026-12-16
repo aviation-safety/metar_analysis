@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <link rel="icon" href="./favicon.svg" />
 <title>METAR // TACTICAL</title>
-  <script type="module" crossorigin src="./assets/index-BrXEPWfO.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BpwGjwET.css">
+  <script type="module" crossorigin src="./assets/index-BASZBRvX.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DJsJF63Y.css">
 </head>
 <body>
 <div id="stage">
@@ -19,13 +19,14 @@
   <div class="brand"><i></i>METAR<b>//</b>TACTICAL</div>
   <label class="sel"><span>APT</span><select id="apt"></select></label>
   <nav id="modes">
-    <button data-mode="tower"><em>01</em>TOWER AR</button>
-    <button data-mode="hud"><em>02</em>TACTICAL HUD</button>
-    <button data-mode="strata"><em>03</em>3D STRATA</button>
-    <button data-mode="cube"><em>04</em>DIORAMA CUBE</button>
+    <button data-mode="tower" data-s="TOWER"><em>01</em>TOWER AR</button>
+    <button data-mode="hud" data-s="HUD"><em>02</em>TACTICAL HUD</button>
+    <button data-mode="strata" data-s="STRATA"><em>03</em>3D STRATA</button>
+    <button data-mode="cube" data-s="CUBE"><em>04</em>DIORAMA CUBE</button>
   </nav>
   <div class="spacer"></div>
   <div id="src" title="데이터 소스"></div>
+  <button id="btnLeft" class="ghost" aria-label="레이어 패널">☰ LAYERS</button>
   <button id="btnData" class="ghost">⇪ DATA INPUT</button>
   <div id="clock"><div><small>KST</small><b id="ckKst">--</b></div><div><small>UTC</small><b id="ckUtc">--</b></div></div>
 </header>
@@ -42,7 +43,7 @@
 </aside>
 
 <aside id="right" class="panel">
-  <button id="inspClose" title="닫기 (Esc)">✕</button>
+  <button id="inspClose" title="닫기 (Esc)" aria-label="닫기">✕</button>
   <div id="insp"></div>
 </aside>
 

@@ -93,6 +93,7 @@ function updateNodes(W) {
 let lastInsp = '';
 function select(id) { S.sel = id; $('#right').classList.toggle('open', !!id); lastInsp = ''; }
 $('#inspClose').addEventListener('click', () => select(null));
+$('#btnLeft').addEventListener('click', () => $('#left').classList.toggle('open'));
 function updateInspector(W) {
   if (!S.sel) return;
   const html = inspect(S.sel, W, G);
