@@ -3,32 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%23070b12%27/%3E%3Crect x=%279%27 y=%279%27 width=%2714%27 height=%2714%27 fill=%27%2300e5ff%27/%3E%3C/svg%3E">
 <title>METAR Tactical Weather Visualizer — 버전 선택</title>
 <style>
-:root{--bg:#070b12;--cy:#00e5ff;--am:#ffb300;--dim:#5d7384;--line:rgba(0,229,255,.22)}
+:root{--bg:#070b12;--cy:#00e5ff;--am:#ffb300;--dim:#5d7384;--line:rgba(0,229,255,.22);--ease-out:cubic-bezier(.23,1,.32,1)}
 *{box-sizing:border-box;margin:0;padding:0}
-body{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:44px;padding:32px;background:var(--bg);color:#b7c9d6;font:13px/1.6 "JetBrains Mono","SF Mono",ui-monospace,Menlo,monospace;letter-spacing:.03em;
+body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:44px;padding:32px;background:var(--bg);color:#b7c9d6;font:13px/1.6 "JetBrains Mono","SF Mono",ui-monospace,Menlo,monospace;letter-spacing:.03em;word-break:keep-all;
 background-image:linear-gradient(rgba(0,229,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(0,229,255,.06) 1px,transparent 1px);background-size:48px 48px}
 h1{font-size:clamp(20px,3.4vw,34px);font-weight:600;letter-spacing:.22em;color:#eaf8fd;text-align:center}
 h1 b{color:var(--cy);font-weight:400}
-p.sub{color:var(--dim);text-align:center;margin-top:10px;font-size:12px}
-.row{display:flex;gap:28px;flex-wrap:wrap;justify-content:center}
-a.card{position:relative;width:340px;padding:26px 24px 22px;border:1px solid var(--line);background:rgba(7,11,18,.75);text-decoration:none;color:inherit;transition:.18s}
-a.card::before,a.card::after{content:"";position:absolute;width:12px;height:12px;border:2px solid var(--c);transition:.18s}
+p.sub{color:var(--dim);text-align:center;margin:10px auto 0;font-size:12px;max-width:44ch;text-wrap:balance}
+.row{width:100%;max-width:740px;display:flex;gap:28px;flex-wrap:wrap;justify-content:center}
+a.card{position:relative;width:min(340px,100%);padding:26px 24px 22px;border:1px solid var(--line);background:rgba(7,11,18,.75);text-decoration:none;color:inherit;transition:border-color .2s ease,background-color .2s ease,box-shadow .2s ease,transform .2s var(--ease-out);animation:rise .5s var(--ease-out) backwards}
+a.card:nth-child(2){animation-delay:.07s}
+.hd{animation:rise .5s var(--ease-out) backwards}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+a.card::before,a.card::after{content:"";position:absolute;width:12px;height:12px;border:2px solid var(--c);transition:width .2s var(--ease-out),height .2s var(--ease-out)}
 a.card::before{left:-1px;top:-1px;border-right:0;border-bottom:0}a.card::after{right:-1px;bottom:-1px;border-left:0;border-top:0}
-a.card:hover{border-color:var(--c);background:rgba(0,229,255,.07);box-shadow:0 0 30px color-mix(in srgb,var(--c) 30%,transparent);transform:translateY(-3px)}
+@media(hover:hover){a.card:hover{border-color:var(--c);background:color-mix(in srgb,var(--c) 7%,rgba(7,11,18,.75));box-shadow:0 0 30px color-mix(in srgb,var(--c) 30%,transparent);transform:translateY(-3px)}
 a.card:hover::before,a.card:hover::after{width:22px;height:22px}
+a.card:hover .go{background:var(--c);color:#021016}}
+a.card:active{transform:scale(.985);transition-duration:.1s}
+a.card:focus-visible{outline:2px solid var(--c);outline-offset:4px}
+a.card:focus-visible .go{background:var(--c);color:#021016}
 .n{color:var(--c);font-size:11px;letter-spacing:.3em}
 .t{font-size:21px;color:#fff;margin:8px 0 2px;letter-spacing:.12em}
 .by{color:var(--dim);font-size:11px;margin-bottom:14px}
 ul{list-style:none;font-size:12px;color:#8ca4b4;margin-bottom:20px}li::before{content:"▸ ";color:var(--c)}
-.go{display:block;text-align:center;border:1px solid var(--c);color:var(--c);padding:9px;letter-spacing:.3em;font-weight:700;transition:.18s}
-a.card:hover .go{background:var(--c);color:#021016}
+.go{display:block;text-align:center;border:1px solid var(--c);color:var(--c);padding:9px;letter-spacing:.3em;font-weight:700;transition:background-color .2s ease,color .2s ease}
+@media(max-width:420px){body{gap:28px;padding:24px 16px}.row{gap:18px}h1{letter-spacing:.14em}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}}
 footer{color:var(--dim);font-size:11px;text-align:center}
 </style>
 </head>
 <body>
-<div><h1>METAR<b>//</b>TACTICAL</h1><p class="sub">항공기상청 METAR/SPECI · 전술 HUD + 타임랩스 3D 시각화 — 구현 버전을 선택하세요</p></div>
+<div class="hd"><h1>METAR<b>//</b>TACTICAL</h1><p class="sub">항공기상청 METAR/SPECI · 전술 HUD + 타임랩스 3D 시각화 — 구현 버전을 선택하세요</p></div>
 <div class="row">
   <a class="card" href="./claude/" style="--c:#00e5ff">
     <div class="n">VERSION A</div><div class="t">CLAUDE</div><div class="by">Claude Sonnet 5.5</div>
