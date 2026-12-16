@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>METAR Tactical Weather Visualizer — 버전 선택</title>
+<style>
+:root{--bg:#070b12;--cy:#00e5ff;--am:#ffb300;--dim:#5d7384;--line:rgba(0,229,255,.22)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:44px;padding:32px;background:var(--bg);color:#b7c9d6;font:13px/1.6 "JetBrains Mono","SF Mono",ui-monospace,Menlo,monospace;letter-spacing:.03em;
+background-image:linear-gradient(rgba(0,229,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(0,229,255,.06) 1px,transparent 1px);background-size:48px 48px}
+h1{font-size:clamp(20px,3.4vw,34px);font-weight:600;letter-spacing:.22em;color:#eaf8fd;text-align:center}
+h1 b{color:var(--cy);font-weight:400}
+p.sub{color:var(--dim);text-align:center;margin-top:10px;font-size:12px}
+.row{display:flex;gap:28px;flex-wrap:wrap;justify-content:center}
+a.card{position:relative;width:340px;padding:26px 24px 22px;border:1px solid var(--line);background:rgba(7,11,18,.75);text-decoration:none;color:inherit;transition:.18s}
+a.card::before,a.card::after{content:"";position:absolute;width:12px;height:12px;border:2px solid var(--c);transition:.18s}
+a.card::before{left:-1px;top:-1px;border-right:0;border-bottom:0}a.card::after{right:-1px;bottom:-1px;border-left:0;border-top:0}
+a.card:hover{border-color:var(--c);background:rgba(0,229,255,.07);box-shadow:0 0 30px color-mix(in srgb,var(--c) 30%,transparent);transform:translateY(-3px)}
+a.card:hover::before,a.card:hover::after{width:22px;height:22px}
+.n{color:var(--c);font-size:11px;letter-spacing:.3em}
+.t{font-size:21px;color:#fff;margin:8px 0 2px;letter-spacing:.12em}
+.by{color:var(--dim);font-size:11px;margin-bottom:14px}
+ul{list-style:none;font-size:12px;color:#8ca4b4;margin-bottom:20px}li::before{content:"▸ ";color:var(--c)}
+.go{display:block;text-align:center;border:1px solid var(--c);color:var(--c);padding:9px;letter-spacing:.3em;font-weight:700;transition:.18s}
+a.card:hover .go{background:var(--c);color:#021016}
+footer{color:var(--dim);font-size:11px;text-align:center}
+</style>
+</head>
+<body>
+<div><h1>METAR<b>//</b>TACTICAL</h1><p class="sub">항공기상청 METAR/SPECI · 전술 HUD + 타임랩스 3D 시각화 — 구현 버전을 선택하세요</p></div>
+<div class="row">
+  <a class="card" href="./claude/" style="--c:#00e5ff">
+    <div class="n">VERSION A</div><div class="t">CLAUDE</div><div class="by">Claude Sonnet 5.5</div>
+    <ul><li>01 TOWER AR · 02 TACTICAL HUD</li><li>03 3D STRATA · 04 DIORAMA CUBE</li><li>태양고도 기반 하늘·야간 활주로 등화</li><li>정풍/측풍 · 비행등급 · 스마트 핀</li></ul>
+    <span class="go">ENTER ▸</span>
+  </a>
+  <a class="card" href="./antigravity/" style="--c:#ffb300">
+    <div class="n">VERSION B</div><div class="t">ANTIGRAVITY</div><div class="by">Google Antigravity (Gemini)</div>
+    <ul><li>01 TOWER AR · 02 TACTICAL HUD</li><li>03 3D STRATA · 04 DIORAMA CUBE</li><li>팔란티어 스타일 온톨로지 · 인스펙터</li><li>타임랩스 · 데이터 입력 모달</li></ul>
+    <span class="go">ENTER ▸</span>
+  </a>
+</div>
+<footer>데이터: global.amo.go.kr METAR/SPECI · RKPS RKSI RKPC RKSS</footer>
+</body>
+</html>

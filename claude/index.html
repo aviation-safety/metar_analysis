@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<link rel="icon" href="./favicon.svg" />
+<title>METAR // TACTICAL</title>
+  <script type="module" crossorigin src="./assets/index-BrXEPWfO.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BpwGjwET.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="c2d"></canvas>
+  <canvas id="c3d"></canvas>
+  <div id="vignette"></div>
+</div>
+
+<header id="top">
+  <div class="brand"><i></i>METAR<b>//</b>TACTICAL</div>
+  <label class="sel"><span>APT</span><select id="apt"></select></label>
+  <nav id="modes">
+    <button data-mode="tower"><em>01</em>TOWER AR</button>
+    <button data-mode="hud"><em>02</em>TACTICAL HUD</button>
+    <button data-mode="strata"><em>03</em>3D STRATA</button>
+    <button data-mode="cube"><em>04</em>DIORAMA CUBE</button>
+  </nav>
+  <div class="spacer"></div>
+  <div id="src" title="데이터 소스"></div>
+  <button id="btnData" class="ghost">⇪ DATA INPUT</button>
+  <div id="clock"><div><small>KST</small><b id="ckKst">--</b></div><div><small>UTC</small><b id="ckUtc">--</b></div></div>
+</header>
+
+<aside id="left" class="panel">
+  <section>
+    <h3>LAYERS</h3>
+    <div id="layers"></div>
+  </section>
+  <section class="grow">
+    <h3>ONTOLOGY <small>클릭 → 인스펙터</small></h3>
+    <div id="nodes"></div>
+  </section>
+</aside>
+
+<aside id="right" class="panel">
+  <button id="inspClose" title="닫기 (Esc)">✕</button>
+  <div id="insp"></div>
+</aside>
+
+<div id="modeHint"></div>
+<div id="statusLine"></div>
+
+<footer id="bottom">
+  <div class="ctrl">
+    <button id="btnPrevPin" title="이전 핀 ([)">⏮</button>
+    <button id="btnPlay" title="재생/일시정지 (Space)">▶</button>
+    <button id="btnNextPin" title="다음 핀 (])">⏭</button>
+    <div id="speeds"><button data-s="1" class="on">1×</button><button data-s="2">2×</button><button data-s="5">5×</button></div>
+    <div id="tReadout"></div>
+  </div>
+  <div id="timeline">
+    <div id="lanes"></div>
+    <div id="track"><div id="ticks"></div><div id="played"></div><div id="head"><span id="headTag"></span></div></div>
+    <div id="axis"></div>
+  </div>
+</footer>
+<div id="tip"></div>
+
+<div id="modal" hidden>
+  <div class="dlg">
+    <div class="dlgHead"><b>DATA INPUT</b><small>AMO 웹 표 복사(TSV) · CSV · METAR 원문 · JSON 자동 판별</small><button id="mClose">✕</button></div>
+    <div id="drop"><p>파일을 여기에 드롭 <u>(.csv .tsv .txt .json)</u> 하거나 <label class="linkbtn">파일 선택<input type="file" id="mFile" accept=".csv,.tsv,.txt,.json,text/*" hidden></label></p>
+      <textarea id="mText" spellcheck="false" placeholder="예)&#10;METAR RKPS 160000Z 04005KT 9999 FEW030 BKN060 07/03 Q1027 NOSIG=&#10;&#10;또는 global.amo.go.kr 표를 드래그 복사 → 붙여넣기 (탭 구분)"></textarea>
+    </div>
+    <div class="dlgRow">
+      <label>공항 <input id="mIcao" maxlength="4" placeholder="자동"></label>
+      <label>기준일(UTC, 선택) <input id="mAnchor" type="date"></label>
+      <label class="chk"><input id="mMerge" type="checkbox"> 기존 데이터에 병합</label>
+    </div>
+    <div id="mPreview"></div>
+    <div class="dlgRow end"><button id="mApply" class="go" disabled>APPLY</button></div>
+  </div>
+</div>
+<div id="dropVeil" hidden>DROP TO LOAD</div>
+</body>
+</html>

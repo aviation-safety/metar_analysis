@@ -1,0 +1,1 @@
+{"name":"metar-tactical","private":true,"type":"module","version":"1.0.0","scripts":{"dev":"vite --host 127.0.0.1","build":"vite build","fetch":"python3 scripts/fetch_metar.py"},"dependencies":{"three":"^0.187.0","vite":"^8.4.4"}}

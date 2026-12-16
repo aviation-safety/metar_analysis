@@ -1,0 +1,1349 @@
+{
+  "icao": "RKPC",
+  "stationName": "제주(RKPC)",
+  "fetchedAtKst": "2026-12-16T09:00:00+09:00",
+  "count": 32,
+  "records": [
+    {
+      "station": "제주(RKPC)",
+      "utc": "00:00",
+      "kst": "09:00",
+      "kind": "METARSCIAL",
+      "obsTime": "150000Z",
+      "isoUtc": "2026-12-15T00:00:00Z",
+      "isoKst": "2026-12-15T09:00:00+09:00",
+      "windDir": 130,
+      "windDirRaw": "130",
+      "windVariable": false,
+      "windSpeed": 7,
+      "windGust": null,
+      "windRaw": "7/-",
+      "visibility": 4000,
+      "wx": "-RA BR",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 1100,
+          "raw": "4/011"
+        },
+        {
+          "okta": 6,
+          "heightFt": 3000,
+          "raw": "6/030"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 3000,
+      "tempC": 10.0,
+      "pressureHpa": 1027.2,
+      "pressureInterpolated": false,
+      "precipMm": 2.1,
+      "precipRaw": "2.1",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "00:00",
+      "kst": "09:00",
+      "kind": "METARSPECI",
+      "obsTime": "150000Z",
+      "isoUtc": "2026-12-15T00:00:00Z",
+      "isoKst": "2026-12-15T09:00:00+09:00",
+      "windDir": 130,
+      "windDirRaw": "130",
+      "windVariable": false,
+      "windSpeed": 7,
+      "windGust": null,
+      "windRaw": "7/-",
+      "visibility": 4000,
+      "wx": "-RA",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 1100,
+          "raw": "4/011"
+        },
+        {
+          "okta": 6,
+          "heightFt": 3000,
+          "raw": "6/030"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 3000,
+      "tempC": 10.0,
+      "pressureHpa": 1027.2,
+      "pressureInterpolated": false,
+      "precipMm": 2.1,
+      "precipRaw": "2.1",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "00:40",
+      "kst": "09:40",
+      "kind": "SPECI",
+      "obsTime": "150040Z",
+      "isoUtc": "2026-12-15T00:40:00Z",
+      "isoKst": "2026-12-15T09:40:00+09:00",
+      "windDir": 130,
+      "windDirRaw": "130",
+      "windVariable": false,
+      "windSpeed": 8,
+      "windGust": null,
+      "windRaw": "8/-",
+      "visibility": 4000,
+      "wx": "RA BR",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 1000,
+          "raw": "4/010"
+        },
+        {
+          "okta": 6,
+          "heightFt": 3000,
+          "raw": "6/030"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 3000,
+      "tempC": 10.0,
+      "pressureHpa": 1027.5,
+      "pressureInterpolated": false,
+      "precipMm": 2.6,
+      "precipRaw": "2.6",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "01:00",
+      "kst": "10:00",
+      "kind": "METAR",
+      "obsTime": "150100Z",
+      "isoUtc": "2026-12-15T01:00:00Z",
+      "isoKst": "2026-12-15T10:00:00+09:00",
+      "windDir": 120,
+      "windDirRaw": "120",
+      "windVariable": false,
+      "windSpeed": 8,
+      "windGust": null,
+      "windRaw": "8/-",
+      "visibility": 4000,
+      "wx": "RA BR",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 1000,
+          "raw": "4/010"
+        },
+        {
+          "okta": 6,
+          "heightFt": 3000,
+          "raw": "6/030"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 3000,
+      "tempC": 10.0,
+      "pressureHpa": 1027.8,
+      "pressureInterpolated": false,
+      "precipMm": 3.0,
+      "precipRaw": "3",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "01:00",
+      "kst": "10:00",
+      "kind": "METARSCIAL",
+      "obsTime": "150100Z",
+      "isoUtc": "2026-12-15T01:00:00Z",
+      "isoKst": "2026-12-15T10:00:00+09:00",
+      "windDir": 120,
+      "windDirRaw": "120",
+      "windVariable": false,
+      "windSpeed": 8,
+      "windGust": null,
+      "windRaw": "8/-",
+      "visibility": 4000,
+      "wx": "RA BR",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 1000,
+          "raw": "4/010"
+        },
+        {
+          "okta": 6,
+          "heightFt": 3000,
+          "raw": "6/030"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 3000,
+      "tempC": 10.0,
+      "pressureHpa": 1027.8,
+      "pressureInterpolated": false,
+      "precipMm": 3.0,
+      "precipRaw": "3",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "02:00",
+      "kst": "11:00",
+      "kind": "METAR",
+      "obsTime": "150200Z",
+      "isoUtc": "2026-12-15T02:00:00Z",
+      "isoKst": "2026-12-15T11:00:00+09:00",
+      "windDir": 120,
+      "windDirRaw": "120",
+      "windVariable": false,
+      "windSpeed": 9,
+      "windGust": null,
+      "windRaw": "9/-",
+      "visibility": 4000,
+      "wx": "RA BR",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 1300,
+          "raw": "4/013"
+        },
+        {
+          "okta": 6,
+          "heightFt": 3000,
+          "raw": "6/030"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 3000,
+      "tempC": 10.0,
+      "pressureHpa": 1027.9,
+      "pressureInterpolated": false,
+      "precipMm": 3.9,
+      "precipRaw": "3.9",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "02:41",
+      "kst": "11:41",
+      "kind": "SPECI",
+      "obsTime": "150241Z",
+      "isoUtc": "2026-12-15T02:41:00Z",
+      "isoKst": "2026-12-15T11:41:00+09:00",
+      "windDir": 100,
+      "windDirRaw": "100",
+      "windVariable": false,
+      "windSpeed": 8,
+      "windGust": null,
+      "windRaw": "8/-",
+      "visibility": 5000,
+      "wx": "-RA BR",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 1100,
+          "raw": "4/011"
+        },
+        {
+          "okta": 6,
+          "heightFt": 3000,
+          "raw": "6/030"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 3000,
+      "tempC": 10.1,
+      "pressureHpa": 1027.6,
+      "pressureInterpolated": false,
+      "precipMm": 1.9,
+      "precipRaw": "1.9",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "03:00",
+      "kst": "12:00",
+      "kind": "METAR",
+      "obsTime": "150300Z",
+      "isoUtc": "2026-12-15T03:00:00Z",
+      "isoKst": "2026-12-15T12:00:00+09:00",
+      "windDir": 80,
+      "windDirRaw": "080",
+      "windVariable": false,
+      "windSpeed": 13,
+      "windGust": null,
+      "windRaw": "13/-",
+      "visibility": 5000,
+      "wx": "-RA BR",
+      "totalCloud": 7,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 1400,
+          "raw": "4/014"
+        },
+        {
+          "okta": 7,
+          "heightFt": 3000,
+          "raw": "7/030"
+        }
+      ],
+      "ceilingFt": 3000,
+      "tempC": 10.8,
+      "pressureHpa": 1027.2,
+      "pressureInterpolated": false,
+      "precipMm": 0.5,
+      "precipRaw": "0.5",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "04:00",
+      "kst": "13:00",
+      "kind": "METAR",
+      "obsTime": "150400Z",
+      "isoUtc": "2026-12-15T04:00:00Z",
+      "isoKst": "2026-12-15T13:00:00+09:00",
+      "windDir": 70,
+      "windDirRaw": "070",
+      "windVariable": false,
+      "windSpeed": 12,
+      "windGust": null,
+      "windRaw": "12/-",
+      "visibility": 8000,
+      "wx": "-RA",
+      "totalCloud": 7,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 1500,
+          "raw": "4/015"
+        },
+        {
+          "okta": 7,
+          "heightFt": 3000,
+          "raw": "7/030"
+        }
+      ],
+      "ceilingFt": 3000,
+      "tempC": 10.9,
+      "pressureHpa": 1026.8,
+      "pressureInterpolated": false,
+      "precipMm": 0.2,
+      "precipRaw": "0.2",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "05:00",
+      "kst": "14:00",
+      "kind": "METAR",
+      "obsTime": "150500Z",
+      "isoUtc": "2026-12-15T05:00:00Z",
+      "isoKst": "2026-12-15T14:00:00+09:00",
+      "windDir": 70,
+      "windDirRaw": "070",
+      "windVariable": false,
+      "windSpeed": 11,
+      "windGust": null,
+      "windRaw": "11/-",
+      "visibility": 9000,
+      "wx": "-RA",
+      "totalCloud": 7,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 1400,
+          "raw": "4/014"
+        },
+        {
+          "okta": 7,
+          "heightFt": 3000,
+          "raw": "7/030"
+        }
+      ],
+      "ceilingFt": 3000,
+      "tempC": 10.9,
+      "pressureHpa": 1026.6,
+      "pressureInterpolated": false,
+      "precipMm": 0.1,
+      "precipRaw": "0.1",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "06:00",
+      "kst": "15:00",
+      "kind": "METAR",
+      "obsTime": "150600Z",
+      "isoUtc": "2026-12-15T06:00:00Z",
+      "isoKst": "2026-12-15T15:00:00+09:00",
+      "windDir": 80,
+      "windDirRaw": "080",
+      "windVariable": false,
+      "windSpeed": 10,
+      "windGust": null,
+      "windRaw": "10/-",
+      "visibility": 5000,
+      "wx": "-RA BR",
+      "totalCloud": 7,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 1400,
+          "raw": "4/014"
+        },
+        {
+          "okta": 7,
+          "heightFt": 3000,
+          "raw": "7/030"
+        }
+      ],
+      "ceilingFt": 3000,
+      "tempC": 10.6,
+      "pressureHpa": 1026.1,
+      "pressureInterpolated": false,
+      "precipMm": 0.3,
+      "precipRaw": "0.3",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "07:00",
+      "kst": "16:00",
+      "kind": "METAR",
+      "obsTime": "150700Z",
+      "isoUtc": "2026-12-15T07:00:00Z",
+      "isoKst": "2026-12-15T16:00:00+09:00",
+      "windDir": 120,
+      "windDirRaw": "120",
+      "windVariable": false,
+      "windSpeed": 6,
+      "windGust": null,
+      "windRaw": "6/-",
+      "visibility": 5000,
+      "wx": "-RA BR",
+      "totalCloud": 7,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 1500,
+          "raw": "4/015"
+        },
+        {
+          "okta": 7,
+          "heightFt": 3000,
+          "raw": "7/030"
+        }
+      ],
+      "ceilingFt": 3000,
+      "tempC": 10.4,
+      "pressureHpa": 1026.4,
+      "pressureInterpolated": false,
+      "precipMm": 0.4,
+      "precipRaw": "0.4",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "07:00",
+      "kst": "16:00",
+      "kind": "METARSCIAL",
+      "obsTime": "150700Z",
+      "isoUtc": "2026-12-15T07:00:00Z",
+      "isoKst": "2026-12-15T16:00:00+09:00",
+      "windDir": 120,
+      "windDirRaw": "120",
+      "windVariable": false,
+      "windSpeed": 6,
+      "windGust": null,
+      "windRaw": "6/-",
+      "visibility": 5000,
+      "wx": "-RA BR",
+      "totalCloud": 7,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 1500,
+          "raw": "4/015"
+        },
+        {
+          "okta": 7,
+          "heightFt": 3000,
+          "raw": "7/030"
+        }
+      ],
+      "ceilingFt": 3000,
+      "tempC": 10.4,
+      "pressureHpa": 1026.4,
+      "pressureInterpolated": false,
+      "precipMm": 0.4,
+      "precipRaw": "0.4",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "08:00",
+      "kst": "17:00",
+      "kind": "METAR",
+      "obsTime": "150800Z",
+      "isoUtc": "2026-12-15T08:00:00Z",
+      "isoKst": "2026-12-15T17:00:00+09:00",
+      "windDir": 110,
+      "windDirRaw": "110",
+      "windVariable": false,
+      "windSpeed": 7,
+      "windGust": null,
+      "windRaw": "7/-",
+      "visibility": 5000,
+      "wx": "-RA BR",
+      "totalCloud": 7,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 1500,
+          "raw": "4/015"
+        },
+        {
+          "okta": 7,
+          "heightFt": 3000,
+          "raw": "7/030"
+        }
+      ],
+      "ceilingFt": 3000,
+      "tempC": 10.5,
+      "pressureHpa": 1026.7,
+      "pressureInterpolated": false,
+      "precipMm": 0.8,
+      "precipRaw": "0.8",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "09:00",
+      "kst": "18:00",
+      "kind": "METAR",
+      "obsTime": "150900Z",
+      "isoUtc": "2026-12-15T09:00:00Z",
+      "isoKst": "2026-12-15T18:00:00+09:00",
+      "windDir": 130,
+      "windDirRaw": "130",
+      "windVariable": false,
+      "windSpeed": 7,
+      "windGust": null,
+      "windRaw": "7/-",
+      "visibility": 5000,
+      "wx": "-RA BR",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 1500,
+          "raw": "4/015"
+        },
+        {
+          "okta": 7,
+          "heightFt": 3000,
+          "raw": "7/030"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 3000,
+      "tempC": 10.4,
+      "pressureHpa": 1026.9,
+      "pressureInterpolated": false,
+      "precipMm": 1.2,
+      "precipRaw": "1.2",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "10:00",
+      "kst": "19:00",
+      "kind": "METARSPECI",
+      "obsTime": "151000Z",
+      "isoUtc": "2026-12-15T10:00:00Z",
+      "isoKst": "2026-12-15T19:00:00+09:00",
+      "windDir": 100,
+      "windDirRaw": "100",
+      "windVariable": false,
+      "windSpeed": 7,
+      "windGust": null,
+      "windRaw": "7/-",
+      "visibility": 3000,
+      "wx": "RA BR",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 1500,
+          "raw": "4/015"
+        },
+        {
+          "okta": 7,
+          "heightFt": 3000,
+          "raw": "7/030"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 3000,
+      "tempC": 10.2,
+      "pressureHpa": 1027.2,
+      "pressureInterpolated": false,
+      "precipMm": 3.7,
+      "precipRaw": "3.7",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "11:00",
+      "kst": "20:00",
+      "kind": "METARSPECI",
+      "obsTime": "151100Z",
+      "isoUtc": "2026-12-15T11:00:00Z",
+      "isoKst": "2026-12-15T20:00:00+09:00",
+      "windDir": 120,
+      "windDirRaw": "120",
+      "windVariable": false,
+      "windSpeed": 6,
+      "windGust": null,
+      "windRaw": "6/-",
+      "visibility": 5000,
+      "wx": "RA BR",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 1000,
+          "raw": "4/010"
+        },
+        {
+          "okta": 7,
+          "heightFt": 3000,
+          "raw": "7/030"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 3000,
+      "tempC": 10.0,
+      "pressureHpa": 1027.2,
+      "pressureInterpolated": false,
+      "precipMm": 4.9,
+      "precipRaw": "4.9",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "12:00",
+      "kst": "21:00",
+      "kind": "METAR",
+      "obsTime": "151200Z",
+      "isoUtc": "2026-12-15T12:00:00Z",
+      "isoKst": "2026-12-15T21:00:00+09:00",
+      "windDir": 120,
+      "windDirRaw": "120",
+      "windVariable": false,
+      "windSpeed": 6,
+      "windGust": null,
+      "windRaw": "6/-",
+      "visibility": 5000,
+      "wx": "-RA BR",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 800,
+          "raw": "4/008"
+        },
+        {
+          "okta": 7,
+          "heightFt": 2500,
+          "raw": "7/025"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 2500,
+      "tempC": 10.2,
+      "pressureHpa": 1027.3,
+      "pressureInterpolated": false,
+      "precipMm": 2.0,
+      "precipRaw": "2",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "13:00",
+      "kst": "22:00",
+      "kind": "METARSPECI",
+      "obsTime": "151300Z",
+      "isoUtc": "2026-12-15T13:00:00Z",
+      "isoKst": "2026-12-15T22:00:00+09:00",
+      "windDir": 90,
+      "windDirRaw": "090",
+      "windVariable": false,
+      "windSpeed": 9,
+      "windGust": null,
+      "windRaw": "9/-",
+      "visibility": 4500,
+      "wx": "RA BR",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 1000,
+          "raw": "4/010"
+        },
+        {
+          "okta": 7,
+          "heightFt": 2500,
+          "raw": "7/025"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 2500,
+      "tempC": 10.4,
+      "pressureHpa": 1026.8,
+      "pressureInterpolated": false,
+      "precipMm": 2.2,
+      "precipRaw": "2.2",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "14:00",
+      "kst": "23:00",
+      "kind": "METAR",
+      "obsTime": "151400Z",
+      "isoUtc": "2026-12-15T14:00:00Z",
+      "isoKst": "2026-12-15T23:00:00+09:00",
+      "windDir": 60,
+      "windDirRaw": "060",
+      "windVariable": false,
+      "windSpeed": 12,
+      "windGust": null,
+      "windRaw": "12/-",
+      "visibility": 4500,
+      "wx": "RA BR",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 1000,
+          "raw": "4/010"
+        },
+        {
+          "okta": 7,
+          "heightFt": 2500,
+          "raw": "7/025"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 2500,
+      "tempC": 11.1,
+      "pressureHpa": 1026.6,
+      "pressureInterpolated": false,
+      "precipMm": 2.8,
+      "precipRaw": "2.8",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "14:00",
+      "kst": "23:00",
+      "kind": "METARSPECI",
+      "obsTime": "151400Z",
+      "isoUtc": "2026-12-15T14:00:00Z",
+      "isoKst": "2026-12-15T23:00:00+09:00",
+      "windDir": 60,
+      "windDirRaw": "060",
+      "windVariable": false,
+      "windSpeed": 12,
+      "windGust": null,
+      "windRaw": "12/-",
+      "visibility": 4500,
+      "wx": "RA BR",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 1000,
+          "raw": "4/010"
+        },
+        {
+          "okta": 7,
+          "heightFt": 2500,
+          "raw": "7/025"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 2500,
+      "tempC": 11.1,
+      "pressureHpa": 1026.6,
+      "pressureInterpolated": false,
+      "precipMm": 2.8,
+      "precipRaw": "2.8",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "15:00",
+      "kst": "00:00",
+      "kind": "METAR",
+      "obsTime": "151500Z",
+      "isoUtc": "2026-12-15T15:00:00Z",
+      "isoKst": "2026-12-16T00:00:00+09:00",
+      "windDir": 60,
+      "windDirRaw": "060",
+      "windVariable": false,
+      "windSpeed": 12,
+      "windGust": null,
+      "windRaw": "12/-",
+      "visibility": 3500,
+      "wx": "RA BR",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 1000,
+          "raw": "4/010"
+        },
+        {
+          "okta": 7,
+          "heightFt": 2500,
+          "raw": "7/025"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 2500,
+      "tempC": 11.1,
+      "pressureHpa": 1026.6,
+      "pressureInterpolated": false,
+      "precipMm": 2.8,
+      "precipRaw": "2.8",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "15:00",
+      "kst": "00:00",
+      "kind": "METARSCIAL",
+      "obsTime": "151500Z",
+      "isoUtc": "2026-12-15T15:00:00Z",
+      "isoKst": "2026-12-16T00:00:00+09:00",
+      "windDir": 60,
+      "windDirRaw": "060",
+      "windVariable": false,
+      "windSpeed": 12,
+      "windGust": null,
+      "windRaw": "12/-",
+      "visibility": 4500,
+      "wx": "RA BR",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 1000,
+          "raw": "4/010"
+        },
+        {
+          "okta": 7,
+          "heightFt": 2500,
+          "raw": "7/025"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 2500,
+      "tempC": 11.1,
+      "pressureHpa": 1026.6,
+      "pressureInterpolated": false,
+      "precipMm": 2.8,
+      "precipRaw": "2.8",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "16:00",
+      "kst": "01:00",
+      "kind": "METAR",
+      "obsTime": "151600Z",
+      "isoUtc": "2026-12-15T16:00:00Z",
+      "isoKst": "2026-12-16T01:00:00+09:00",
+      "windDir": 70,
+      "windDirRaw": "070",
+      "windVariable": false,
+      "windSpeed": 12,
+      "windGust": null,
+      "windRaw": "12/-",
+      "visibility": 4500,
+      "wx": "RA BR",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 1000,
+          "raw": "4/010"
+        },
+        {
+          "okta": 7,
+          "heightFt": 2500,
+          "raw": "7/025"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 2500,
+      "tempC": 10.8,
+      "pressureHpa": 1026.1,
+      "pressureInterpolated": false,
+      "precipMm": 3.2,
+      "precipRaw": "3.2",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "17:00",
+      "kst": "02:00",
+      "kind": "METAR",
+      "obsTime": "151700Z",
+      "isoUtc": "2026-12-15T17:00:00Z",
+      "isoKst": "2026-12-16T02:00:00+09:00",
+      "windDir": 60,
+      "windDirRaw": "060",
+      "windVariable": false,
+      "windSpeed": 12,
+      "windGust": null,
+      "windRaw": "12/-",
+      "visibility": 4000,
+      "wx": "RA BR",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 900,
+          "raw": "4/009"
+        },
+        {
+          "okta": 7,
+          "heightFt": 2500,
+          "raw": "7/025"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 2500,
+      "tempC": 11.0,
+      "pressureHpa": 1025.7,
+      "pressureInterpolated": false,
+      "precipMm": 2.5,
+      "precipRaw": "2.5",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "18:00",
+      "kst": "03:00",
+      "kind": "METAR",
+      "obsTime": "151800Z",
+      "isoUtc": "2026-12-15T18:00:00Z",
+      "isoKst": "2026-12-16T03:00:00+09:00",
+      "windDir": 60,
+      "windDirRaw": "060",
+      "windVariable": false,
+      "windSpeed": 10,
+      "windGust": null,
+      "windRaw": "10/-",
+      "visibility": 4000,
+      "wx": "RA BR",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 700,
+          "raw": "4/007"
+        },
+        {
+          "okta": 7,
+          "heightFt": 2500,
+          "raw": "7/025"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 2500,
+      "tempC": 11.0,
+      "pressureHpa": 1025.8,
+      "pressureInterpolated": false,
+      "precipMm": 3.5,
+      "precipRaw": "3.5",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "19:00",
+      "kst": "04:00",
+      "kind": "METAR",
+      "obsTime": "151900Z",
+      "isoUtc": "2026-12-15T19:00:00Z",
+      "isoKst": "2026-12-16T04:00:00+09:00",
+      "windDir": 60,
+      "windDirRaw": "060",
+      "windVariable": false,
+      "windSpeed": 12,
+      "windGust": null,
+      "windRaw": "12/-",
+      "visibility": 4500,
+      "wx": "RA BR",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 700,
+          "raw": "4/007"
+        },
+        {
+          "okta": 7,
+          "heightFt": 2500,
+          "raw": "7/025"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 2500,
+      "tempC": 11.2,
+      "pressureHpa": 1024.9,
+      "pressureInterpolated": false,
+      "precipMm": 2.5,
+      "precipRaw": "2.5",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "20:00",
+      "kst": "05:00",
+      "kind": "METAR",
+      "obsTime": "152000Z",
+      "isoUtc": "2026-12-15T20:00:00Z",
+      "isoKst": "2026-12-16T05:00:00+09:00",
+      "windDir": 60,
+      "windDirRaw": "060",
+      "windVariable": false,
+      "windSpeed": 12,
+      "windGust": null,
+      "windRaw": "12/-",
+      "visibility": 3000,
+      "wx": "RA BR",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 700,
+          "raw": "4/007"
+        },
+        {
+          "okta": 7,
+          "heightFt": 2500,
+          "raw": "7/025"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 2500,
+      "tempC": 10.6,
+      "pressureHpa": 1024.7,
+      "pressureInterpolated": false,
+      "precipMm": 2.8,
+      "precipRaw": "2.8",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "21:00",
+      "kst": "06:00",
+      "kind": "METAR",
+      "obsTime": "152100Z",
+      "isoUtc": "2026-12-15T21:00:00Z",
+      "isoKst": "2026-12-16T06:00:00+09:00",
+      "windDir": 60,
+      "windDirRaw": "060",
+      "windVariable": false,
+      "windSpeed": 12,
+      "windGust": null,
+      "windRaw": "12/-",
+      "visibility": 4000,
+      "wx": "-RA BR",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 700,
+          "raw": "4/007"
+        },
+        {
+          "okta": 7,
+          "heightFt": 2500,
+          "raw": "7/025"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 2500,
+      "tempC": 10.6,
+      "pressureHpa": 1024.3,
+      "pressureInterpolated": false,
+      "precipMm": 1.6,
+      "precipRaw": "1.6",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "22:00",
+      "kst": "07:00",
+      "kind": "METARSPECI",
+      "obsTime": "152200Z",
+      "isoUtc": "2026-12-15T22:00:00Z",
+      "isoKst": "2026-12-16T07:00:00+09:00",
+      "windDir": 60,
+      "windDirRaw": "060",
+      "windVariable": false,
+      "windSpeed": 12,
+      "windGust": null,
+      "windRaw": "12/-",
+      "visibility": 3000,
+      "wx": "RA BR",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 5,
+          "heightFt": 500,
+          "raw": "5/005"
+        },
+        {
+          "okta": 7,
+          "heightFt": 2500,
+          "raw": "7/025"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 500,
+      "tempC": 10.8,
+      "pressureHpa": 1024.2,
+      "pressureInterpolated": false,
+      "precipMm": 2.1,
+      "precipRaw": "2.1",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "23:00",
+      "kst": "08:00",
+      "kind": "METARSPECI",
+      "obsTime": "152300Z",
+      "isoUtc": "2026-12-15T23:00:00Z",
+      "isoKst": "2026-12-16T08:00:00+09:00",
+      "windDir": 70,
+      "windDirRaw": "070",
+      "windVariable": false,
+      "windSpeed": 11,
+      "windGust": null,
+      "windRaw": "11/-",
+      "visibility": 3000,
+      "wx": "RA BR",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 5,
+          "heightFt": 500,
+          "raw": "5/005"
+        },
+        {
+          "okta": 7,
+          "heightFt": 2500,
+          "raw": "7/025"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 500,
+      "tempC": 11.1,
+      "pressureHpa": 1024.2,
+      "pressureInterpolated": false,
+      "precipMm": 2.3,
+      "precipRaw": "2.3",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "제주(RKPC)",
+      "utc": "00:00",
+      "kst": "09:00",
+      "kind": "METAR",
+      "obsTime": "160000Z",
+      "isoUtc": "2026-12-16T00:00:00Z",
+      "isoKst": "2026-12-16T09:00:00+09:00",
+      "windDir": 70,
+      "windDirRaw": "070",
+      "windVariable": false,
+      "windSpeed": 13,
+      "windGust": null,
+      "windRaw": "13/-",
+      "visibility": 2500,
+      "wx": "RA BR",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 5,
+          "heightFt": 500,
+          "raw": "5/005"
+        },
+        {
+          "okta": 7,
+          "heightFt": 2500,
+          "raw": "7/025"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 500,
+      "tempC": 11.5,
+      "pressureHpa": 1023.8,
+      "pressureInterpolated": false,
+      "precipMm": 3.4,
+      "precipRaw": "3.4",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    }
+  ]
+}

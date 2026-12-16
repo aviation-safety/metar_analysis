@@ -1,0 +1,996 @@
+{
+  "icao": "RKSS",
+  "stationName": "김포(RKSS)",
+  "fetchedAtKst": "2026-12-16T09:00:00+09:00",
+  "count": 26,
+  "records": [
+    {
+      "station": "김포(RKSS)",
+      "utc": "00:00",
+      "kst": "09:00",
+      "kind": "METAR",
+      "obsTime": "150000Z",
+      "isoUtc": "2026-12-15T00:00:00Z",
+      "isoKst": "2026-12-15T09:00:00+09:00",
+      "windDir": 80,
+      "windDirRaw": "080",
+      "windVariable": false,
+      "windSpeed": 7,
+      "windGust": null,
+      "windRaw": "7/-",
+      "visibility": 10000,
+      "wx": "",
+      "totalCloud": 7,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 4500,
+          "raw": "4/045"
+        },
+        {
+          "okta": 7,
+          "heightFt": 8000,
+          "raw": "7/080"
+        }
+      ],
+      "ceilingFt": 8000,
+      "tempC": 6.1,
+      "pressureHpa": 1030.1,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "김포(RKSS)",
+      "utc": "01:00",
+      "kst": "10:00",
+      "kind": "METARSCIAL",
+      "obsTime": "150100Z",
+      "isoUtc": "2026-12-15T01:00:00Z",
+      "isoKst": "2026-12-15T10:00:00+09:00",
+      "windDir": 110,
+      "windDirRaw": "110",
+      "windVariable": false,
+      "windSpeed": 10,
+      "windGust": null,
+      "windRaw": "10/-",
+      "visibility": 10000,
+      "wx": "",
+      "totalCloud": 7,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 4500,
+          "raw": "4/045"
+        },
+        {
+          "okta": 7,
+          "heightFt": 8000,
+          "raw": "7/080"
+        }
+      ],
+      "ceilingFt": 8000,
+      "tempC": 7.0,
+      "pressureHpa": 1030.3,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "김포(RKSS)",
+      "utc": "02:00",
+      "kst": "11:00",
+      "kind": "METAR",
+      "obsTime": "150200Z",
+      "isoUtc": "2026-12-15T02:00:00Z",
+      "isoKst": "2026-12-15T11:00:00+09:00",
+      "windDir": 70,
+      "windDirRaw": "070",
+      "windVariable": false,
+      "windSpeed": 7,
+      "windGust": null,
+      "windRaw": "7/-",
+      "visibility": 10000,
+      "wx": "",
+      "totalCloud": 7,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 4500,
+          "raw": "4/045"
+        },
+        {
+          "okta": 7,
+          "heightFt": 8000,
+          "raw": "7/080"
+        }
+      ],
+      "ceilingFt": 8000,
+      "tempC": 7.5,
+      "pressureHpa": 1030.1,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "김포(RKSS)",
+      "utc": "02:00",
+      "kst": "11:00",
+      "kind": "METARSCIAL",
+      "obsTime": "150200Z",
+      "isoUtc": "2026-12-15T02:00:00Z",
+      "isoKst": "2026-12-15T11:00:00+09:00",
+      "windDir": 70,
+      "windDirRaw": "070",
+      "windVariable": false,
+      "windSpeed": 7,
+      "windGust": null,
+      "windRaw": "7/-",
+      "visibility": 10000,
+      "wx": "",
+      "totalCloud": 7,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 4500,
+          "raw": "4/045"
+        },
+        {
+          "okta": 7,
+          "heightFt": 8000,
+          "raw": "7/080"
+        }
+      ],
+      "ceilingFt": 8000,
+      "tempC": 7.5,
+      "pressureHpa": 1030.1,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "김포(RKSS)",
+      "utc": "03:00",
+      "kst": "12:00",
+      "kind": "METAR",
+      "obsTime": "150300Z",
+      "isoUtc": "2026-12-15T03:00:00Z",
+      "isoKst": "2026-12-15T12:00:00+09:00",
+      "windDir": 90,
+      "windDirRaw": "090",
+      "windVariable": false,
+      "windSpeed": 8,
+      "windGust": null,
+      "windRaw": "8/-",
+      "visibility": 10000,
+      "wx": "",
+      "totalCloud": 7,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 4500,
+          "raw": "4/045"
+        },
+        {
+          "okta": 7,
+          "heightFt": 8000,
+          "raw": "7/080"
+        }
+      ],
+      "ceilingFt": 8000,
+      "tempC": 8.3,
+      "pressureHpa": 1029.6,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "김포(RKSS)",
+      "utc": "04:00",
+      "kst": "13:00",
+      "kind": "METARSCIAL",
+      "obsTime": "150400Z",
+      "isoUtc": "2026-12-15T04:00:00Z",
+      "isoKst": "2026-12-15T13:00:00+09:00",
+      "windDir": 120,
+      "windDirRaw": "120",
+      "windVariable": false,
+      "windSpeed": 10,
+      "windGust": null,
+      "windRaw": "10/-",
+      "visibility": 10000,
+      "wx": "",
+      "totalCloud": 7,
+      "layers": [
+        {
+          "okta": 3,
+          "heightFt": 4500,
+          "raw": "3/045"
+        },
+        {
+          "okta": 7,
+          "heightFt": 8000,
+          "raw": "7/080"
+        }
+      ],
+      "ceilingFt": 8000,
+      "tempC": 8.8,
+      "pressureHpa": 1028.9,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "김포(RKSS)",
+      "utc": "05:00",
+      "kst": "14:00",
+      "kind": "METAR",
+      "obsTime": "150500Z",
+      "isoUtc": "2026-12-15T05:00:00Z",
+      "isoKst": "2026-12-15T14:00:00+09:00",
+      "windDir": 110,
+      "windDirRaw": "110",
+      "windVariable": false,
+      "windSpeed": 7,
+      "windGust": null,
+      "windRaw": "7/-",
+      "visibility": 10000,
+      "wx": "",
+      "totalCloud": 7,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 4500,
+          "raw": "4/045"
+        },
+        {
+          "okta": 7,
+          "heightFt": 8000,
+          "raw": "7/080"
+        }
+      ],
+      "ceilingFt": 8000,
+      "tempC": 8.9,
+      "pressureHpa": 1028.2,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "김포(RKSS)",
+      "utc": "06:00",
+      "kst": "15:00",
+      "kind": "METAR",
+      "obsTime": "150600Z",
+      "isoUtc": "2026-12-15T06:00:00Z",
+      "isoKst": "2026-12-15T15:00:00+09:00",
+      "windDir": 100,
+      "windDirRaw": "100",
+      "windVariable": false,
+      "windSpeed": 9,
+      "windGust": null,
+      "windRaw": "9/-",
+      "visibility": 10000,
+      "wx": "",
+      "totalCloud": 7,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 4500,
+          "raw": "4/045"
+        },
+        {
+          "okta": 7,
+          "heightFt": 8000,
+          "raw": "7/080"
+        }
+      ],
+      "ceilingFt": 8000,
+      "tempC": 9.1,
+      "pressureHpa": 1027.8,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "김포(RKSS)",
+      "utc": "07:00",
+      "kst": "16:00",
+      "kind": "METAR",
+      "obsTime": "150700Z",
+      "isoUtc": "2026-12-15T07:00:00Z",
+      "isoKst": "2026-12-15T16:00:00+09:00",
+      "windDir": 100,
+      "windDirRaw": "100",
+      "windVariable": false,
+      "windSpeed": 9,
+      "windGust": null,
+      "windRaw": "9/-",
+      "visibility": 10000,
+      "wx": "",
+      "totalCloud": 7,
+      "layers": [
+        {
+          "okta": 6,
+          "heightFt": 4500,
+          "raw": "6/045"
+        },
+        {
+          "okta": 7,
+          "heightFt": 8000,
+          "raw": "7/080"
+        }
+      ],
+      "ceilingFt": 4500,
+      "tempC": 8.8,
+      "pressureHpa": 1028.1,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "김포(RKSS)",
+      "utc": "08:00",
+      "kst": "17:00",
+      "kind": "METAR",
+      "obsTime": "150800Z",
+      "isoUtc": "2026-12-15T08:00:00Z",
+      "isoKst": "2026-12-15T17:00:00+09:00",
+      "windDir": 100,
+      "windDirRaw": "100",
+      "windVariable": false,
+      "windSpeed": 9,
+      "windGust": null,
+      "windRaw": "9/-",
+      "visibility": 10000,
+      "wx": "",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 6,
+          "heightFt": 4500,
+          "raw": "6/045"
+        },
+        {
+          "okta": 8,
+          "heightFt": 8000,
+          "raw": "8/080"
+        }
+      ],
+      "ceilingFt": 4500,
+      "tempC": 8.7,
+      "pressureHpa": 1028.3,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "김포(RKSS)",
+      "utc": "09:00",
+      "kst": "18:00",
+      "kind": "METAR",
+      "obsTime": "150900Z",
+      "isoUtc": "2026-12-15T09:00:00Z",
+      "isoKst": "2026-12-15T18:00:00+09:00",
+      "windDir": 120,
+      "windDirRaw": "120",
+      "windVariable": false,
+      "windSpeed": 9,
+      "windGust": null,
+      "windRaw": "9/-",
+      "visibility": 10000,
+      "wx": "",
+      "totalCloud": 7,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 4500,
+          "raw": "4/045"
+        },
+        {
+          "okta": 7,
+          "heightFt": 8000,
+          "raw": "7/080"
+        }
+      ],
+      "ceilingFt": 8000,
+      "tempC": 8.5,
+      "pressureHpa": 1028.5,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "김포(RKSS)",
+      "utc": "10:00",
+      "kst": "19:00",
+      "kind": "METAR",
+      "obsTime": "151000Z",
+      "isoUtc": "2026-12-15T10:00:00Z",
+      "isoKst": "2026-12-15T19:00:00+09:00",
+      "windDir": 110,
+      "windDirRaw": "110",
+      "windVariable": false,
+      "windSpeed": 9,
+      "windGust": null,
+      "windRaw": "9/-",
+      "visibility": 10000,
+      "wx": "",
+      "totalCloud": 7,
+      "layers": [
+        {
+          "okta": 5,
+          "heightFt": 4500,
+          "raw": "5/045"
+        },
+        {
+          "okta": 7,
+          "heightFt": 8000,
+          "raw": "7/080"
+        }
+      ],
+      "ceilingFt": 4500,
+      "tempC": 8.6,
+      "pressureHpa": 1028.6,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "김포(RKSS)",
+      "utc": "11:00",
+      "kst": "20:00",
+      "kind": "METAR",
+      "obsTime": "151100Z",
+      "isoUtc": "2026-12-15T11:00:00Z",
+      "isoKst": "2026-12-15T20:00:00+09:00",
+      "windDir": 100,
+      "windDirRaw": "100",
+      "windVariable": false,
+      "windSpeed": 5,
+      "windGust": null,
+      "windRaw": "5/-",
+      "visibility": 10000,
+      "wx": "",
+      "totalCloud": 7,
+      "layers": [
+        {
+          "okta": 6,
+          "heightFt": 4500,
+          "raw": "6/045"
+        },
+        {
+          "okta": 7,
+          "heightFt": 8000,
+          "raw": "7/080"
+        }
+      ],
+      "ceilingFt": 4500,
+      "tempC": 8.3,
+      "pressureHpa": 1028.9,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "김포(RKSS)",
+      "utc": "12:00",
+      "kst": "21:00",
+      "kind": "METAR",
+      "obsTime": "151200Z",
+      "isoUtc": "2026-12-15T12:00:00Z",
+      "isoKst": "2026-12-15T21:00:00+09:00",
+      "windDir": 100,
+      "windDirRaw": "100",
+      "windVariable": false,
+      "windSpeed": 7,
+      "windGust": null,
+      "windRaw": "7/-",
+      "visibility": 10000,
+      "wx": "",
+      "totalCloud": 7,
+      "layers": [
+        {
+          "okta": 6,
+          "heightFt": 4500,
+          "raw": "6/045"
+        },
+        {
+          "okta": 7,
+          "heightFt": 7000,
+          "raw": "7/070"
+        }
+      ],
+      "ceilingFt": 4500,
+      "tempC": 8.1,
+      "pressureHpa": 1028.7,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "김포(RKSS)",
+      "utc": "13:00",
+      "kst": "22:00",
+      "kind": "METAR",
+      "obsTime": "151300Z",
+      "isoUtc": "2026-12-15T13:00:00Z",
+      "isoKst": "2026-12-15T22:00:00+09:00",
+      "windDir": 110,
+      "windDirRaw": "110",
+      "windVariable": false,
+      "windSpeed": 8,
+      "windGust": null,
+      "windRaw": "8/-",
+      "visibility": 10000,
+      "wx": "",
+      "totalCloud": 7,
+      "layers": [
+        {
+          "okta": 4,
+          "heightFt": 4500,
+          "raw": "4/045"
+        },
+        {
+          "okta": 7,
+          "heightFt": 7000,
+          "raw": "7/070"
+        }
+      ],
+      "ceilingFt": 7000,
+      "tempC": 7.6,
+      "pressureHpa": 1028.5,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "김포(RKSS)",
+      "utc": "14:00",
+      "kst": "23:00",
+      "kind": "METAR",
+      "obsTime": "151400Z",
+      "isoUtc": "2026-12-15T14:00:00Z",
+      "isoKst": "2026-12-15T23:00:00+09:00",
+      "windDir": 90,
+      "windDirRaw": "090",
+      "windVariable": false,
+      "windSpeed": 6,
+      "windGust": null,
+      "windRaw": "6/-",
+      "visibility": 10000,
+      "wx": "",
+      "totalCloud": 7,
+      "layers": [
+        {
+          "okta": 5,
+          "heightFt": 4000,
+          "raw": "5/040"
+        },
+        {
+          "okta": 7,
+          "heightFt": 7000,
+          "raw": "7/070"
+        }
+      ],
+      "ceilingFt": 4000,
+      "tempC": 7.7,
+      "pressureHpa": 1028.6,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "김포(RKSS)",
+      "utc": "15:00",
+      "kst": "00:00",
+      "kind": "METAR",
+      "obsTime": "151500Z",
+      "isoUtc": "2026-12-15T15:00:00Z",
+      "isoKst": "2026-12-16T00:00:00+09:00",
+      "windDir": 100,
+      "windDirRaw": "100",
+      "windVariable": false,
+      "windSpeed": 7,
+      "windGust": null,
+      "windRaw": "7/-",
+      "visibility": 10000,
+      "wx": "",
+      "totalCloud": 7,
+      "layers": [
+        {
+          "okta": 5,
+          "heightFt": 4000,
+          "raw": "5/040"
+        },
+        {
+          "okta": 7,
+          "heightFt": 7000,
+          "raw": "7/070"
+        }
+      ],
+      "ceilingFt": 4000,
+      "tempC": 7.8,
+      "pressureHpa": 1028.4,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "김포(RKSS)",
+      "utc": "16:00",
+      "kst": "01:00",
+      "kind": "METARSCIAL",
+      "obsTime": "151600Z",
+      "isoUtc": "2026-12-15T16:00:00Z",
+      "isoKst": "2026-12-16T01:00:00+09:00",
+      "windDir": 100,
+      "windDirRaw": "100",
+      "windVariable": false,
+      "windSpeed": 6,
+      "windGust": null,
+      "windRaw": "6/-",
+      "visibility": 10000,
+      "wx": "-RA",
+      "totalCloud": 7,
+      "layers": [
+        {
+          "okta": 6,
+          "heightFt": 4000,
+          "raw": "6/040"
+        },
+        {
+          "okta": 7,
+          "heightFt": 7000,
+          "raw": "7/070"
+        }
+      ],
+      "ceilingFt": 4000,
+      "tempC": 7.4,
+      "pressureHpa": 1028.1,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "김포(RKSS)",
+      "utc": "17:00",
+      "kst": "02:00",
+      "kind": "METAR",
+      "obsTime": "151700Z",
+      "isoUtc": "2026-12-15T17:00:00Z",
+      "isoKst": "2026-12-16T02:00:00+09:00",
+      "windDir": 100,
+      "windDirRaw": "100",
+      "windVariable": false,
+      "windSpeed": 6,
+      "windGust": null,
+      "windRaw": "6/-",
+      "visibility": 10000,
+      "wx": "",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 6,
+          "heightFt": 3500,
+          "raw": "6/035"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 3500,
+      "tempC": 7.2,
+      "pressureHpa": 1028.3,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "김포(RKSS)",
+      "utc": "18:00",
+      "kst": "03:00",
+      "kind": "METAR",
+      "obsTime": "151800Z",
+      "isoUtc": "2026-12-15T18:00:00Z",
+      "isoKst": "2026-12-16T03:00:00+09:00",
+      "windDir": 110,
+      "windDirRaw": "110",
+      "windVariable": false,
+      "windSpeed": 7,
+      "windGust": null,
+      "windRaw": "7/-",
+      "visibility": 10000,
+      "wx": "",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 6,
+          "heightFt": 3500,
+          "raw": "6/035"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 3500,
+      "tempC": 7.2,
+      "pressureHpa": 1028.2,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "김포(RKSS)",
+      "utc": "19:00",
+      "kst": "04:00",
+      "kind": "METAR",
+      "obsTime": "151900Z",
+      "isoUtc": "2026-12-15T19:00:00Z",
+      "isoKst": "2026-12-16T04:00:00+09:00",
+      "windDir": 120,
+      "windDirRaw": "120",
+      "windVariable": false,
+      "windSpeed": 7,
+      "windGust": null,
+      "windRaw": "7/-",
+      "visibility": 10000,
+      "wx": "-RA",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 6,
+          "heightFt": 3000,
+          "raw": "6/030"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 3000,
+      "tempC": 7.0,
+      "pressureHpa": 1027.8,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "김포(RKSS)",
+      "utc": "20:00",
+      "kst": "05:00",
+      "kind": "METAR",
+      "obsTime": "152000Z",
+      "isoUtc": "2026-12-15T20:00:00Z",
+      "isoKst": "2026-12-16T05:00:00+09:00",
+      "windDir": 110,
+      "windDirRaw": "110",
+      "windVariable": false,
+      "windSpeed": 10,
+      "windGust": null,
+      "windRaw": "10/-",
+      "visibility": 10000,
+      "wx": "",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 6,
+          "heightFt": 3000,
+          "raw": "6/030"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 3000,
+      "tempC": 6.8,
+      "pressureHpa": 1027.2,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "김포(RKSS)",
+      "utc": "21:00",
+      "kst": "06:00",
+      "kind": "METAR",
+      "obsTime": "152100Z",
+      "isoUtc": "2026-12-15T21:00:00Z",
+      "isoKst": "2026-12-16T06:00:00+09:00",
+      "windDir": 120,
+      "windDirRaw": "120",
+      "windVariable": false,
+      "windSpeed": 7,
+      "windGust": null,
+      "windRaw": "7/-",
+      "visibility": 10000,
+      "wx": "",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 6,
+          "heightFt": 3000,
+          "raw": "6/030"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 3000,
+      "tempC": 6.7,
+      "pressureHpa": 1027.0,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "김포(RKSS)",
+      "utc": "22:00",
+      "kst": "07:00",
+      "kind": "METAR",
+      "obsTime": "152200Z",
+      "isoUtc": "2026-12-15T22:00:00Z",
+      "isoKst": "2026-12-16T07:00:00+09:00",
+      "windDir": 120,
+      "windDirRaw": "120",
+      "windVariable": false,
+      "windSpeed": 7,
+      "windGust": null,
+      "windRaw": "7/-",
+      "visibility": 10000,
+      "wx": "",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 7,
+          "heightFt": 2800,
+          "raw": "7/028"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 2800,
+      "tempC": 6.8,
+      "pressureHpa": 1027.3,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "김포(RKSS)",
+      "utc": "23:00",
+      "kst": "08:00",
+      "kind": "METAR",
+      "obsTime": "152300Z",
+      "isoUtc": "2026-12-15T23:00:00Z",
+      "isoKst": "2026-12-16T08:00:00+09:00",
+      "windDir": 140,
+      "windDirRaw": "140",
+      "windVariable": false,
+      "windSpeed": 14,
+      "windGust": null,
+      "windRaw": "14/-",
+      "visibility": 10000,
+      "wx": "",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 7,
+          "heightFt": 2500,
+          "raw": "7/025"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 2500,
+      "tempC": 6.8,
+      "pressureHpa": 1027.1,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    },
+    {
+      "station": "김포(RKSS)",
+      "utc": "00:00",
+      "kst": "09:00",
+      "kind": "METAR",
+      "obsTime": "160000Z",
+      "isoUtc": "2026-12-16T00:00:00Z",
+      "isoKst": "2026-12-16T09:00:00+09:00",
+      "windDir": 130,
+      "windDirRaw": "130",
+      "windVariable": false,
+      "windSpeed": 13,
+      "windGust": null,
+      "windRaw": "13/-",
+      "visibility": 10000,
+      "wx": "-RA",
+      "totalCloud": 8,
+      "layers": [
+        {
+          "okta": 7,
+          "heightFt": 3000,
+          "raw": "7/030"
+        },
+        {
+          "okta": 8,
+          "heightFt": 7000,
+          "raw": "8/070"
+        }
+      ],
+      "ceilingFt": 3000,
+      "tempC": 5.7,
+      "pressureHpa": 1027.6,
+      "pressureInterpolated": false,
+      "precipMm": 0.0,
+      "precipRaw": "",
+      "snowCm": 0.0,
+      "snowRaw": ""
+    }
+  ]
+}

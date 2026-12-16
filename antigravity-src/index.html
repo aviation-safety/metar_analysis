@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AERO-INTEL // METAR Tactical Weather HUD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div id="app" class="hud-shell">
+    <!-- TOP BAR -->
+    <header class="hud-topbar">
+      <div class="brand-block">
+        <span class="pulse-dot"></span>
+        <span class="brand-title">AERO-INTEL // METAR HUD</span>
+        <span class="brand-sub" id="station-badge">RKPS · SACHEON AB</span>
+      </div>
+
+      <div class="airport-controls">
+        <label class="hud-label" for="airport-select">STN</label>
+        <select id="airport-select" class="hud-select">
+          <option value="RKPS">RKPS · 사천</option>
+          <option value="RKSI">RKSI · 인천</option>
+          <option value="RKPC">RKPC · 제주</option>
+          <option value="RKSS">RKSS · 김포</option>
+        </select>
+      </div>
+
+      <nav class="mode-tabs" id="mode-tabs">
+        <button class="mode-tab active" data-mode="01">
+          <span class="tab-num">01</span>
+          <span class="tab-name">TOWER AR</span>
+        </button>
+        <button class="mode-tab" data-mode="02">
+          <span class="tab-num">02</span>
+          <span class="tab-name">TACTICAL HUD</span>
+        </button>
+        <button class="mode-tab" data-mode="03">
+          <span class="tab-num">03</span>
+          <span class="tab-name">3D STRATA</span>
+        </button>
+        <button class="mode-tab" data-mode="04">
+          <span class="tab-num">04</span>
+          <span class="tab-name">DIORAMA CUBE</span>
+        </button>
+      </nav>
+
+      <div class="top-actions">
+        <div class="live-telemetry">
+          <span class="tele-chip" id="tele-kind">METAR</span>
+          <span class="tele-chip" id="tele-time">--:-- KST</span>
+          <span class="tele-chip flt-cat" id="tele-cat">VFR</span>
+        </div>
+        <button id="btn-ingest" class="hud-btn primary">
+          <span>+ DATA INGEST</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- MAIN WORKSPACE -->
+    <main class="hud-main">
+      <!-- LEFT PANEL: LAYER TOGGLES & ONTOLOGY OBJECTS -->
+      <aside class="hud-left">
+        <section class="hud-section">
+          <div class="section-header">
+            <span>LAYER MATRIX</span>
+            <span class="dim-code">SYS.04</span>
+          </div>
+          <div class="layer-toggles" id="layer-toggles">
+            <label class="toggle-row">
+              <input type="checkbox" data-layer="clouds" checked />
+              <span class="toggle-box"></span>
+              <span class="toggle-label">[구름층] CLOUD DECKS</span>
+            </label>
+            <label class="toggle-row">
+              <input type="checkbox" data-layer="wind" checked />
+              <span class="toggle-box"></span>
+              <span class="toggle-label">[바람 유선] WIND STREAM</span>
+            </label>
+            <label class="toggle-row">
+              <input type="checkbox" data-layer="visRing" checked />
+              <span class="toggle-box"></span>
+              <span class="toggle-label">[시정 링] VISIBILITY RING</span>
+            </label>
+            <label class="toggle-row">
+              <input type="checkbox" data-layer="precip" checked />
+              <span class="toggle-box"></span>
+              <span class="toggle-label">[강수/안개] PRECIP &amp; FOG</span>
+            </label>
+            <label class="toggle-row">
+              <input type="checkbox" data-layer="arTags" checked />
+              <span class="toggle-box"></span>
+              <span class="toggle-label">[AR 태그] LEADER TAGS</span>
+            </label>
+          </div>
+        </section>
+
+        <section class="hud-section ontology-section">
+          <div class="section-header">
+            <span>ONTOLOGY NODES</span>
+            <span class="dim-code">DRILLDOWN</span>
+          </div>
+          <div class="ontology-list" id="ontology-list">
+            <button class="onto-node" data-node="wind">
+              <div class="onto-head">
+                <span class="onto-id">NODE.01 // WIND VECTOR</span>
+                <span class="onto-arrow">&gt;</span>
+              </div>
+              <div class="onto-val" id="node-wind-val">---° / -- KT</div>
+            </button>
+
+            <button class="onto-node" data-node="vis">
+              <div class="onto-head">
+                <span class="onto-id">NODE.02 // VISIBILITY &amp; WX</span>
+                <span class="onto-arrow">&gt;</span>
+              </div>
+              <div class="onto-val" id="node-vis-val">10,000 M · NSW</div>
+            </button>
+
+            <button class="onto-node" data-node="cloud">
+              <div class="onto-head">
+                <span class="onto-id">NODE.03 // CLOUD CEILING</span>
+                <span class="onto-arrow">&gt;</span>
+              </div>
+              <div class="onto-val" id="node-cloud-val">-/8 · UNL</div>
+            </button>
+
+            <button class="onto-node" data-node="baro">
+              <div class="onto-head">
+                <span class="onto-id">NODE.04 // BARO &amp; TEMP</span>
+                <span class="onto-arrow">&gt;</span>
+              </div>
+              <div class="onto-val" id="node-baro-val">----.- hPa · --.-°C</div>
+            </button>
+
+            <button class="onto-node" data-node="runway">
+              <div class="onto-head">
+                <span class="onto-id">NODE.05 // RUNWAY OPS</span>
+                <span class="onto-arrow">&gt;</span>
+              </div>
+              <div class="onto-val" id="node-rwy-val">RWY -- · VFR</div>
+            </button>
+          </div>
+        </section>
+
+        <section class="hud-section raw-obs-section">
+          <div class="section-header">
+            <span>OBS TELEMETRY</span>
+            <span class="dim-code" id="obs-seq">--/--</span>
+          </div>
+          <div class="raw-obs-box" id="raw-obs-box">LOADING TELEMETRY...</div>
+        </section>
+      </aside>
+
+      <!-- CENTER VIEWPORT -->
+      <section class="hud-viewport" id="hud-viewport">
+        <div class="hud-grid-overlay"></div>
+        <div id="canvas-stage" class="canvas-stage"></div>
+        <div class="viewport-corner tl"></div>
+        <div class="viewport-corner tr"></div>
+        <div class="viewport-corner bl"></div>
+        <div class="viewport-corner br"></div>
+        <div class="viewport-hint" id="viewport-hint">
+          MODE 01 // TOWER AR · CLICK TAGS OR NODES TO INSPECT
+        </div>
+      </section>
+
+      <!-- RIGHT SLIDE INSPECTOR PANEL -->
+      <aside class="hud-inspector" id="hud-inspector">
+        <div class="inspector-header">
+          <div>
+            <div class="inspector-kicker" id="inspector-kicker">ONTOLOGY INSPECTOR</div>
+            <h2 class="inspector-title" id="inspector-title">SELECT A NODE</h2>
+          </div>
+          <button id="btn-close-inspector" class="hud-btn icon-btn" title="Close Inspector">×</button>
+        </div>
+        <div class="inspector-body" id="inspector-body"></div>
+      </aside>
+    </main>
+
+    <!-- BOTTOM TIMELAPSE SCRUBBER + SMART PINS -->
+    <footer class="hud-timeline">
+      <div class="timeline-controls">
+        <button id="btn-prev" class="hud-btn" title="Previous Observation">&lt;|</button>
+        <button id="btn-play" class="hud-btn primary" title="Play / Pause Timelapse">▶ PLAY</button>
+        <button id="btn-next" class="hud-btn" title="Next Observation">|&gt;</button>
+        <div class="speed-group" id="speed-group">
+          <button class="speed-btn active" data-speed="1">1x</button>
+          <button class="speed-btn" data-speed="2">2x</button>
+          <button class="speed-btn" data-speed="5">5x</button>
+        </div>
+        <button id="btn-interp" class="hud-btn toggle active" title="Interpolate between frames">
+          INTERP: ON
+        </button>
+      </div>
+
+      <div class="scrubber-wrap">
+        <div class="smart-pins-track" id="smart-pins-track"></div>
+        <input
+          type="range"
+          id="timeline-slider"
+          class="timeline-slider"
+          min="0"
+          max="1"
+          step="0.01"
+          value="0"
+        />
+        <div class="timeline-ticks" id="timeline-ticks"></div>
+      </div>
+
+      <div class="timeline-readout">
+        <div class="readout-main" id="tl-kst">----.--.-- --:-- KST</div>
+        <div class="readout-sub" id="tl-utc">--:--Z · --</div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- DATA INGEST MODAL -->
+  <div id="ingest-modal" class="hud-modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <div class="inspector-kicker">DATA INGESTION PIPELINE</div>
+          <h3 class="inspector-title">PASTE METAR / TSV / CSV OR DROP FILE</h3>
+        </div>
+        <button id="btn-close-modal" class="hud-btn icon-btn">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="drop-zone" id="drop-zone">
+          <div>DRAG &amp; DROP `.csv`, `.tsv`, `.txt`, `.json` FILE HERE</div>
+          <label class="hud-btn secondary file-btn">
+            SELECT FILE
+            <input type="file" id="file-input" accept=".csv,.tsv,.txt,.json" hidden />
+          </label>
+        </div>
+
+        <div class="preset-row">
+          <span class="hud-label">QUICK SCENARIO:</span>
+          <button id="btn-load-storm-demo" class="hud-btn secondary">
+            LOAD SQUALL / GUST / FOG SCENARIO
+          </button>
+          <button id="btn-load-raw-sample" class="hud-btn secondary">
+            INSERT SAMPLE RAW METAR
+          </button>
+        </div>
+
+        <textarea
+          id="ingest-textarea"
+          class="ingest-textarea"
+          placeholder="1) global.amo.go.kr 표 복사·붙여넣기 (TSV)&#10;2) CSV 데이터 붙여넣기&#10;3) ICAO METAR 원문 (예: METAR RKPS 160000Z 04015G26KT 1800 -RA BR BKN008 OVC020 06/05 Q1018=)"
+        ></textarea>
+
+        <div id="ingest-status" class="ingest-status"></div>
+      </div>
+      <div class="modal-footer">
+        <button id="btn-cancel-modal" class="hud-btn">CANCEL</button>
+        <button id="btn-apply-ingest" class="hud-btn primary">PARSE &amp; INJECT</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

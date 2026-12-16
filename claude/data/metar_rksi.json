@@ -1,0 +1,1482 @@
+{
+ "icao": "RKSI",
+ "name": "인천(RKSI)",
+ "source": "https://global.amo.go.kr/control/metar-metreport-dep1.do?stnCd=RKSI",
+ "fetchedAt": "2026-12-16T00:21Z",
+ "records": [
+  {
+   "t": "2026-12-15T00:00Z",
+   "kst": "2026-12-15T09:00",
+   "type": "METAR",
+   "wdir": 50,
+   "vrb": false,
+   "wspd": 8,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 6,
+   "layers": [
+    {
+     "amt": 6,
+     "base": 50
+    },
+    null,
+    null,
+    null
+   ],
+   "temp": 4.5,
+   "qnh": 1029.8,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T00:30Z",
+   "kst": "2026-12-15T09:30",
+   "type": "METAR",
+   "wdir": 50,
+   "vrb": false,
+   "wspd": 9,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 6,
+   "layers": [
+    {
+     "amt": 4,
+     "base": 50
+    },
+    {
+     "amt": 6,
+     "base": 150
+    },
+    null,
+    null
+   ],
+   "temp": 4.9,
+   "qnh": 1029.9,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T01:00Z",
+   "kst": "2026-12-15T10:00",
+   "type": "METAR",
+   "wdir": 50,
+   "vrb": false,
+   "wspd": 8,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 4,
+     "base": 50
+    },
+    {
+     "amt": 7,
+     "base": 80
+    },
+    null,
+    null
+   ],
+   "temp": 5.5,
+   "qnh": 1030.1,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T01:30Z",
+   "kst": "2026-12-15T10:30",
+   "type": "METAR",
+   "wdir": 60,
+   "vrb": false,
+   "wspd": 6,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 4,
+     "base": 45
+    },
+    {
+     "amt": 7,
+     "base": 80
+    },
+    null,
+    null
+   ],
+   "temp": 6.7,
+   "qnh": 1030.1,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T02:00Z",
+   "kst": "2026-12-15T11:00",
+   "type": "METAR",
+   "wdir": 100,
+   "vrb": false,
+   "wspd": 8,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 2,
+     "base": 45
+    },
+    {
+     "amt": 7,
+     "base": 80
+    },
+    null,
+    null
+   ],
+   "temp": 8.0,
+   "qnh": 1030.0,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T02:30Z",
+   "kst": "2026-12-15T11:30",
+   "type": "METAR",
+   "wdir": 110,
+   "vrb": false,
+   "wspd": 10,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 3,
+     "base": 45
+    },
+    {
+     "amt": 7,
+     "base": 80
+    },
+    null,
+    null
+   ],
+   "temp": 7.7,
+   "qnh": 1029.8,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T03:00Z",
+   "kst": "2026-12-15T12:00",
+   "type": "METAR",
+   "wdir": 110,
+   "vrb": false,
+   "wspd": 8,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 4,
+     "base": 45
+    },
+    {
+     "amt": 7,
+     "base": 80
+    },
+    null,
+    null
+   ],
+   "temp": 8.0,
+   "qnh": 1029.4,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T03:30Z",
+   "kst": "2026-12-15T12:30",
+   "type": "METAR",
+   "wdir": 110,
+   "vrb": false,
+   "wspd": 7,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 5,
+     "base": 45
+    },
+    {
+     "amt": 7,
+     "base": 80
+    },
+    null,
+    null
+   ],
+   "temp": 8.3,
+   "qnh": 1029.1,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T04:00Z",
+   "kst": "2026-12-15T13:00",
+   "type": "METAR",
+   "wdir": 100,
+   "vrb": false,
+   "wspd": 7,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 5,
+     "base": 45
+    },
+    {
+     "amt": 7,
+     "base": 80
+    },
+    null,
+    null
+   ],
+   "temp": 8.3,
+   "qnh": 1028.8,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T04:30Z",
+   "kst": "2026-12-15T13:30",
+   "type": "METAR",
+   "wdir": 120,
+   "vrb": false,
+   "wspd": 7,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 5,
+     "base": 45
+    },
+    {
+     "amt": 7,
+     "base": 80
+    },
+    null,
+    null
+   ],
+   "temp": 8.5,
+   "qnh": 1028.6,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T05:00Z",
+   "kst": "2026-12-15T14:00",
+   "type": "METAR",
+   "wdir": 120,
+   "vrb": false,
+   "wspd": 8,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 5,
+     "base": 40
+    },
+    {
+     "amt": 7,
+     "base": 80
+    },
+    null,
+    null
+   ],
+   "temp": 8.7,
+   "qnh": 1028.1,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T05:30Z",
+   "kst": "2026-12-15T14:30",
+   "type": "METAR",
+   "wdir": 110,
+   "vrb": false,
+   "wspd": 7,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 5,
+     "base": 40
+    },
+    {
+     "amt": 7,
+     "base": 80
+    },
+    null,
+    null
+   ],
+   "temp": 8.9,
+   "qnh": 1027.8,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T06:00Z",
+   "kst": "2026-12-15T15:00",
+   "type": "METAR",
+   "wdir": 110,
+   "vrb": false,
+   "wspd": 7,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 5,
+     "base": 40
+    },
+    {
+     "amt": 7,
+     "base": 80
+    },
+    null,
+    null
+   ],
+   "temp": 8.7,
+   "qnh": 1027.9,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T06:30Z",
+   "kst": "2026-12-15T15:30",
+   "type": "METAR",
+   "wdir": 110,
+   "vrb": false,
+   "wspd": 7,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 8,
+   "layers": [
+    {
+     "amt": 5,
+     "base": 40
+    },
+    {
+     "amt": 8,
+     "base": 80
+    },
+    null,
+    null
+   ],
+   "temp": 8.7,
+   "qnh": 1028.1,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T07:00Z",
+   "kst": "2026-12-15T16:00",
+   "type": "METAR",
+   "wdir": 110,
+   "vrb": false,
+   "wspd": 5,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 8,
+   "layers": [
+    {
+     "amt": 6,
+     "base": 40
+    },
+    {
+     "amt": 8,
+     "base": 80
+    },
+    null,
+    null
+   ],
+   "temp": 8.8,
+   "qnh": 1028.1,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T07:30Z",
+   "kst": "2026-12-15T16:30",
+   "type": "METAR",
+   "wdir": 80,
+   "vrb": false,
+   "wspd": 5,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 8,
+   "layers": [
+    {
+     "amt": 6,
+     "base": 40
+    },
+    {
+     "amt": 8,
+     "base": 80
+    },
+    null,
+    null
+   ],
+   "temp": 8.9,
+   "qnh": 1028.1,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T08:00Z",
+   "kst": "2026-12-15T17:00",
+   "type": "METAR",
+   "wdir": 80,
+   "vrb": false,
+   "wspd": 4,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 8,
+   "layers": [
+    {
+     "amt": 6,
+     "base": 40
+    },
+    {
+     "amt": 8,
+     "base": 80
+    },
+    null,
+    null
+   ],
+   "temp": 8.8,
+   "qnh": 1028.1,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T08:30Z",
+   "kst": "2026-12-15T17:30",
+   "type": "METAR",
+   "wdir": 80,
+   "vrb": false,
+   "wspd": 5,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 8,
+   "layers": [
+    {
+     "amt": 6,
+     "base": 40
+    },
+    {
+     "amt": 8,
+     "base": 80
+    },
+    null,
+    null
+   ],
+   "temp": 8.8,
+   "qnh": 1028.2,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T09:00Z",
+   "kst": "2026-12-15T18:00",
+   "type": "METAR",
+   "wdir": 90,
+   "vrb": false,
+   "wspd": 4,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 5,
+     "base": 40
+    },
+    {
+     "amt": 7,
+     "base": 80
+    },
+    null,
+    null
+   ],
+   "temp": 8.7,
+   "qnh": 1028.3,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T09:30Z",
+   "kst": "2026-12-15T18:30",
+   "type": "METAR",
+   "wdir": 90,
+   "vrb": false,
+   "wspd": 5,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 5,
+     "base": 40
+    },
+    {
+     "amt": 7,
+     "base": 80
+    },
+    null,
+    null
+   ],
+   "temp": 8.8,
+   "qnh": 1028.3,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T10:00Z",
+   "kst": "2026-12-15T19:00",
+   "type": "METAR",
+   "wdir": 100,
+   "vrb": false,
+   "wspd": 7,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 8,
+   "layers": [
+    {
+     "amt": 5,
+     "base": 40
+    },
+    {
+     "amt": 8,
+     "base": 80
+    },
+    null,
+    null
+   ],
+   "temp": 8.8,
+   "qnh": 1028.4,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T10:30Z",
+   "kst": "2026-12-15T19:30",
+   "type": "METAR",
+   "wdir": 100,
+   "vrb": false,
+   "wspd": 7,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 8,
+   "layers": [
+    {
+     "amt": 5,
+     "base": 40
+    },
+    {
+     "amt": 8,
+     "base": 80
+    },
+    null,
+    null
+   ],
+   "temp": 8.8,
+   "qnh": 1028.5,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T11:00Z",
+   "kst": "2026-12-15T20:00",
+   "type": "METAR",
+   "wdir": 110,
+   "vrb": false,
+   "wspd": 7,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 5,
+     "base": 40
+    },
+    {
+     "amt": 7,
+     "base": 80
+    },
+    null,
+    null
+   ],
+   "temp": 8.6,
+   "qnh": 1028.6,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T11:30Z",
+   "kst": "2026-12-15T20:30",
+   "type": "METAR",
+   "wdir": 110,
+   "vrb": false,
+   "wspd": 6,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 6,
+     "base": 40
+    },
+    {
+     "amt": 7,
+     "base": 80
+    },
+    null,
+    null
+   ],
+   "temp": 8.5,
+   "qnh": 1028.5,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T12:00Z",
+   "kst": "2026-12-15T21:00",
+   "type": "METAR",
+   "wdir": 100,
+   "vrb": false,
+   "wspd": 6,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 6,
+     "base": 40
+    },
+    {
+     "amt": 7,
+     "base": 70
+    },
+    null,
+    null
+   ],
+   "temp": 8.5,
+   "qnh": 1028.3,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T12:30Z",
+   "kst": "2026-12-15T21:30",
+   "type": "METAR",
+   "wdir": 100,
+   "vrb": false,
+   "wspd": 6,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 6,
+     "base": 40
+    },
+    {
+     "amt": 7,
+     "base": 70
+    },
+    null,
+    null
+   ],
+   "temp": 8.4,
+   "qnh": 1028.4,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T13:00Z",
+   "kst": "2026-12-15T22:00",
+   "type": "METAR",
+   "wdir": 120,
+   "vrb": false,
+   "wspd": 9,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 6,
+   "layers": [
+    {
+     "amt": 6,
+     "base": 40
+    },
+    null,
+    null,
+    null
+   ],
+   "temp": 8.5,
+   "qnh": 1028.3,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T13:30Z",
+   "kst": "2026-12-15T22:30",
+   "type": "METAR",
+   "wdir": 120,
+   "vrb": false,
+   "wspd": 8,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 6,
+   "layers": [
+    {
+     "amt": 6,
+     "base": 40
+    },
+    null,
+    null,
+    null
+   ],
+   "temp": 8.4,
+   "qnh": 1028.2,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T14:00Z",
+   "kst": "2026-12-15T23:00",
+   "type": "METAR",
+   "wdir": 120,
+   "vrb": false,
+   "wspd": 9,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 6,
+   "layers": [
+    {
+     "amt": 6,
+     "base": 45
+    },
+    null,
+    null,
+    null
+   ],
+   "temp": 8.3,
+   "qnh": 1028.2,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T14:30Z",
+   "kst": "2026-12-15T23:30",
+   "type": "METAR",
+   "wdir": 120,
+   "vrb": false,
+   "wspd": 8,
+   "gust": null,
+   "vis": 10000,
+   "wx": [
+    "-RA"
+   ],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 2,
+     "base": 15
+    },
+    {
+     "amt": 7,
+     "base": 40
+    },
+    null,
+    null
+   ],
+   "temp": 8.0,
+   "qnh": 1028.3,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T14:30Z",
+   "kst": "2026-12-15T23:30",
+   "type": "METARSCIAL",
+   "wdir": 120,
+   "vrb": false,
+   "wspd": 8,
+   "gust": null,
+   "vis": 10000,
+   "wx": [
+    "-RA"
+   ],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 2,
+     "base": 15
+    },
+    {
+     "amt": 7,
+     "base": 40
+    },
+    null,
+    null
+   ],
+   "temp": 8.0,
+   "qnh": 1028.3,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T15:00Z",
+   "kst": "2026-12-16T00:00",
+   "type": "METAR",
+   "wdir": 130,
+   "vrb": false,
+   "wspd": 9,
+   "gust": null,
+   "vis": 10000,
+   "wx": [
+    "-RA"
+   ],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 6,
+     "base": 35
+    },
+    {
+     "amt": 7,
+     "base": 70
+    },
+    null,
+    null
+   ],
+   "temp": 7.7,
+   "qnh": 1028.1,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T15:30Z",
+   "kst": "2026-12-16T00:30",
+   "type": "METAR",
+   "wdir": 130,
+   "vrb": false,
+   "wspd": 9,
+   "gust": null,
+   "vis": 10000,
+   "wx": [
+    "-RA"
+   ],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 6,
+     "base": 35
+    },
+    {
+     "amt": 7,
+     "base": 70
+    },
+    null,
+    null
+   ],
+   "temp": 7.7,
+   "qnh": 1028.0,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T16:00Z",
+   "kst": "2026-12-16T01:00",
+   "type": "METAR",
+   "wdir": 120,
+   "vrb": false,
+   "wspd": 8,
+   "gust": null,
+   "vis": 10000,
+   "wx": [
+    "-RA"
+   ],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 6,
+     "base": 35
+    },
+    {
+     "amt": 7,
+     "base": 70
+    },
+    null,
+    null
+   ],
+   "temp": 7.6,
+   "qnh": 1028.1,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T16:30Z",
+   "kst": "2026-12-16T01:30",
+   "type": "METAR",
+   "wdir": 120,
+   "vrb": false,
+   "wspd": 6,
+   "gust": null,
+   "vis": 10000,
+   "wx": [
+    "-RA"
+   ],
+   "cover": 8,
+   "layers": [
+    {
+     "amt": 6,
+     "base": 30
+    },
+    {
+     "amt": 8,
+     "base": 70
+    },
+    null,
+    null
+   ],
+   "temp": 7.5,
+   "qnh": 1028.2,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T17:00Z",
+   "kst": "2026-12-16T02:00",
+   "type": "METAR",
+   "wdir": 130,
+   "vrb": false,
+   "wspd": 8,
+   "gust": null,
+   "vis": 10000,
+   "wx": [
+    "-RA"
+   ],
+   "cover": 8,
+   "layers": [
+    {
+     "amt": 6,
+     "base": 30
+    },
+    {
+     "amt": 8,
+     "base": 70
+    },
+    null,
+    null
+   ],
+   "temp": 7.3,
+   "qnh": 1028.2,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T17:30Z",
+   "kst": "2026-12-16T02:30",
+   "type": "METAR",
+   "wdir": 130,
+   "vrb": false,
+   "wspd": 7,
+   "gust": null,
+   "vis": 10000,
+   "wx": [
+    "-RA"
+   ],
+   "cover": 8,
+   "layers": [
+    {
+     "amt": 6,
+     "base": 30
+    },
+    {
+     "amt": 8,
+     "base": 70
+    },
+    null,
+    null
+   ],
+   "temp": 7.3,
+   "qnh": 1028.2,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T18:00Z",
+   "kst": "2026-12-16T03:00",
+   "type": "METAR",
+   "wdir": 130,
+   "vrb": false,
+   "wspd": 9,
+   "gust": null,
+   "vis": 10000,
+   "wx": [
+    "-RA"
+   ],
+   "cover": 8,
+   "layers": [
+    {
+     "amt": 6,
+     "base": 30
+    },
+    {
+     "amt": 8,
+     "base": 70
+    },
+    null,
+    null
+   ],
+   "temp": 7.1,
+   "qnh": 1027.9,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T18:30Z",
+   "kst": "2026-12-16T03:30",
+   "type": "METARSCIAL",
+   "wdir": 130,
+   "vrb": false,
+   "wspd": 8,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 8,
+   "layers": [
+    {
+     "amt": 5,
+     "base": 30
+    },
+    {
+     "amt": 8,
+     "base": 80
+    },
+    null,
+    null
+   ],
+   "temp": 7.0,
+   "qnh": 1027.6,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T19:00Z",
+   "kst": "2026-12-16T04:00",
+   "type": "METAR",
+   "wdir": 130,
+   "vrb": false,
+   "wspd": 10,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 6,
+     "base": 30
+    },
+    {
+     "amt": 7,
+     "base": 100
+    },
+    null,
+    null
+   ],
+   "temp": 7.0,
+   "qnh": 1027.3,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T19:30Z",
+   "kst": "2026-12-16T04:30",
+   "type": "METAR",
+   "wdir": 130,
+   "vrb": false,
+   "wspd": 9,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 6,
+     "base": 30
+    },
+    {
+     "amt": 7,
+     "base": 120
+    },
+    null,
+    null
+   ],
+   "temp": 7.1,
+   "qnh": 1027.2,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T20:00Z",
+   "kst": "2026-12-16T05:00",
+   "type": "METAR",
+   "wdir": 120,
+   "vrb": false,
+   "wspd": 8,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 5,
+     "base": 30
+    },
+    {
+     "amt": 7,
+     "base": 120
+    },
+    null,
+    null
+   ],
+   "temp": 7.0,
+   "qnh": 1026.7,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T20:30Z",
+   "kst": "2026-12-16T05:30",
+   "type": "METAR",
+   "wdir": 120,
+   "vrb": false,
+   "wspd": 10,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 5,
+     "base": 25
+    },
+    {
+     "amt": 7,
+     "base": 110
+    },
+    null,
+    null
+   ],
+   "temp": 7.0,
+   "qnh": 1026.7,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T21:00Z",
+   "kst": "2026-12-16T06:00",
+   "type": "METAR",
+   "wdir": 130,
+   "vrb": false,
+   "wspd": 11,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 5,
+     "base": 25
+    },
+    {
+     "amt": 7,
+     "base": 110
+    },
+    null,
+    null
+   ],
+   "temp": 6.9,
+   "qnh": 1026.7,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T21:30Z",
+   "kst": "2026-12-16T06:30",
+   "type": "METAR",
+   "wdir": 130,
+   "vrb": false,
+   "wspd": 11,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 5,
+     "base": 25
+    },
+    {
+     "amt": 7,
+     "base": 100
+    },
+    null,
+    null
+   ],
+   "temp": 6.9,
+   "qnh": 1026.8,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T22:00Z",
+   "kst": "2026-12-16T07:00",
+   "type": "METAR",
+   "wdir": 140,
+   "vrb": false,
+   "wspd": 11,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 7,
+   "layers": [
+    {
+     "amt": 5,
+     "base": 40
+    },
+    {
+     "amt": 7,
+     "base": 100
+    },
+    null,
+    null
+   ],
+   "temp": 6.7,
+   "qnh": 1026.9,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T22:30Z",
+   "kst": "2026-12-16T07:30",
+   "type": "METAR",
+   "wdir": 140,
+   "vrb": false,
+   "wspd": 11,
+   "gust": null,
+   "vis": 10000,
+   "wx": [],
+   "cover": 8,
+   "layers": [
+    {
+     "amt": 1,
+     "base": 15
+    },
+    {
+     "amt": 5,
+     "base": 40
+    },
+    {
+     "amt": 8,
+     "base": 90
+    },
+    null
+   ],
+   "temp": 6.6,
+   "qnh": 1026.8,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T23:00Z",
+   "kst": "2026-12-16T08:00",
+   "type": "METARSCIAL",
+   "wdir": 140,
+   "vrb": false,
+   "wspd": 11,
+   "gust": null,
+   "vis": 10000,
+   "wx": [
+    "-RA"
+   ],
+   "cover": 8,
+   "layers": [
+    {
+     "amt": 3,
+     "base": 13
+    },
+    {
+     "amt": 6,
+     "base": 40
+    },
+    {
+     "amt": 8,
+     "base": 80
+    },
+    null
+   ],
+   "temp": 6.4,
+   "qnh": 1027.0,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-15T23:30Z",
+   "kst": "2026-12-16T08:30",
+   "type": "METAR",
+   "wdir": 140,
+   "vrb": false,
+   "wspd": 12,
+   "gust": null,
+   "vis": 10000,
+   "wx": [
+    "-RA"
+   ],
+   "cover": 8,
+   "layers": [
+    {
+     "amt": 3,
+     "base": 11
+    },
+    {
+     "amt": 6,
+     "base": 30
+    },
+    {
+     "amt": 8,
+     "base": 70
+    },
+    null
+   ],
+   "temp": 6.2,
+   "qnh": 1027.3,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  },
+  {
+   "t": "2026-12-16T00:00Z",
+   "kst": "2026-12-16T09:00",
+   "type": "METAR",
+   "wdir": 140,
+   "vrb": false,
+   "wspd": 11,
+   "gust": null,
+   "vis": 10000,
+   "wx": [
+    "-RA"
+   ],
+   "cover": 8,
+   "layers": [
+    {
+     "amt": 2,
+     "base": 10
+    },
+    {
+     "amt": 6,
+     "base": 30
+    },
+    {
+     "amt": 8,
+     "base": 70
+    },
+    null
+   ],
+   "temp": 6.1,
+   "qnh": 1027.5,
+   "qnhFilled": false,
+   "precip": null,
+   "snow": null
+  }
+ ]
+}
